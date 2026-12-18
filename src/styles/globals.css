@@ -1,0 +1,139 @@
+@import './colors.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    -webkit-tap-highlight-color: transparent;
+  }
+  
+  body {
+    background-color: var(--bg-page);
+    color: var(--text-body);
+    font-family: var(--font-tajawal), 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    overflow-x: hidden;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    color: var(--text-main);
+    font-family: var(--font-cairo), 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight: 700;
+  }
+
+  [dir="rtl"] {
+    text-align: right;
+  }
+
+  [dir="ltr"] {
+    text-align: left;
+  }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #f1f5f9;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #cbd5e1;
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #94a3b8;
+}
+
+/* Glassmorphism and badges */
+.glass-header {
+  background: rgba(255, 255, 255, 0.98);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+}
+
+.shadow-custom-sm {
+  box-shadow: 0 2px 8px -2px rgba(0, 43, 73, 0.06), 0 1px 4px -1px rgba(0, 43, 73, 0.04);
+}
+
+.shadow-custom-md {
+  box-shadow: 0 10px 25px -5px rgba(0, 43, 73, 0.08), 0 8px 10px -6px rgba(0, 43, 73, 0.04);
+}
+
+.shadow-custom-lg {
+  box-shadow: 0 20px 35px -10px rgba(0, 43, 73, 0.14), 0 10px 15px -5px rgba(0, 43, 73, 0.06);
+}
+
+/* Smooth Infinite Marquee */
+@keyframes marqueeScroll {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+@keyframes marqueeScrollRtl {
+  0% {
+    transform: translateX(0%);
+  }
+  100% {
+    transform: translateX(50%);
+  }
+}
+
+.animate-marquee {
+  display: flex;
+  width: max-content;
+  animation: marqueeScroll 32s linear infinite;
+}
+
+[dir="rtl"] .animate-marquee {
+  animation: marqueeScrollRtl 32s linear infinite;
+}
+
+.animate-marquee:hover {
+  animation-play-state: paused;
+}
+
+.animate-marquee-reverse {
+  display: flex;
+  width: max-content;
+  animation: marqueeScrollRtl 36s linear infinite;
+}
+
+[dir="rtl"] .animate-marquee-reverse {
+  animation: marqueeScroll 36s linear infinite;
+}
+
+.animate-marquee-reverse:hover {
+  animation-play-state: paused;
+}
+
+/* Subtle architectural dot/grid pattern */
+.bg-grid-pattern {
+  background-image: radial-gradient(rgba(251, 176, 23, 0.14) 1px, transparent 1px);
+  background-size: 24px 24px;
+}
+
+/* Pulse animation for call/whatsapp */
+@keyframes softPulse {
+  0%, 100% {
+    transform: scale(1);
+    box-shadow: 0 0 0 0 rgba(37, 211, 102, 0.5);
+  }
+  50% {
+    transform: scale(1.03);
+    box-shadow: 0 0 0 10px rgba(37, 211, 102, 0);
+  }
+}
+
+.pulse-whatsapp {
+  animation: softPulse 2.5s infinite ease-in-out;
+}

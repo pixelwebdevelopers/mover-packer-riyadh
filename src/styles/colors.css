@@ -1,0 +1,49 @@
+/**
+ * ==============================================================================
+ * MOVERS PACKER RIYADH - THEME COLOR SCHEME CONFIGURATION
+ * Palette derived from the official Movers Packer Riyadh circular emblem
+ * ==============================================================================
+ */
+
+:root {
+  /* --- PRIMARY BRAND COLOR (Deep Midnight Navy from Logo) --- */
+  --brand-primary: #0B2240;         /* Deep Midnight Navy */
+  --brand-primary-hover: #07172C;   /* Deeper Navy on hover */
+  --brand-primary-light: #163A66;   /* Steel Navy Accent */
+  --brand-primary-subtle: #EEF4FA;  /* Soft Cool Navy tint */
+
+  /* --- SECONDARY & HIGHLIGHT COLOR (Amber Gold from Logo Speed Lines) --- */
+  --brand-accent: #FBB017;          /* Vibrant Amber Gold */
+  --brand-accent-hover: #E09800;    /* Rich Gold on hover */
+  --brand-accent-light: #FFF8E7;    /* Warm Amber Cream */
+  --brand-accent-text: #9A6000;     /* High-contrast Dark Gold for text */
+
+  /* --- ACTION BUTTONS (Direct Call & WhatsApp) --- */
+  --action-call: #0EA5E9;           /* Crisp Sky Blue */
+  --action-call-hover: #0284C7;
+  --action-whatsapp: #22C55E;       /* Fresh WhatsApp Green */
+  --action-whatsapp-hover: #16A34A;
+
+  /* --- NEUTRAL BACKGROUNDS --- */
+  --bg-page: #FAFBFD;               /* Warm Crisp Off-White */
+  --bg-section-alt: #F1F5F9;        /* Soft Slate Tint */
+  --bg-dark: #07172C;               /* Midnight Navy Dark Surface */
+  --bg-dark-card: #0E294B;          /* Elevated Navy Card Surface */
+  --bg-card: #FFFFFF;               /* Clean White Card */
+
+  /* --- BORDERS & DIVIDERS --- */
+  --border-subtle: #E2E8F0;         /* Card & Section Borders */
+  --border-focus: #FBB017;          /* Active Amber Gold Border */
+
+  /* --- TYPOGRAPHY COLORS --- */
+  --text-main: #0B2240;             /* Midnight Navy Headings */
+  --text-body: #334155;             /* Readable Slate Gray Body */
+  --text-muted: #64748B;            /* Muted Slate Captions */
+  --text-inverted: #FFFFFF;         /* White Text on Dark Surfaces */
+  --text-accent: #D98A00;           /* Accent Gold Text */
+
+  /* --- TRUST / RATING --- */
+  --rating-star: #FBB017;           /* Amber Gold Star */
+  --badge-trust-bg: #ECFDF5;        /* Mint Trust Badge */
+  --badge-trust-text: #065F46;      /* Deep Emerald Text */
+}
