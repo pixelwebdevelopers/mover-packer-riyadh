@@ -19,6 +19,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
+import { trackContactInteraction } from "@/lib/contactTracker";
 
 export const ContactPageContent: React.FC = () => {
   const { lang, t } = useLanguage();
@@ -37,6 +38,7 @@ export const ContactPageContent: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
+    trackContactInteraction("form", window.location.pathname);
 
     const waMsg =
       lang === "ar"

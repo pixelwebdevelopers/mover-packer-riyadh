@@ -15,6 +15,8 @@ interface DistrictSeed {
   metaTitleAr?: string;
   keywordNoteEn?: string;
   keywordNoteAr?: string;
+  localContextEn: string;
+  localContextAr: string;
 }
 
 const buildDistrict = (s: DistrictSeed): DistrictDetail => ({
@@ -41,11 +43,11 @@ const buildDistrict = (s: DistrictSeed): DistrictDetail => ({
   overview: {
     en: [
       `Movers Packer Riyadh provides dedicated house shifting, villa relocation, and furniture moving and packing services in ${s.enName} (${s.zoneEn}).`,
-      `Our crews know the street layouts, apartment access rules, and parking zones around ${s.roads[0]}, ensuring smooth, scratch-free loading and same-day reassembly.`,
+      s.localContextEn,
     ],
     ar: [
       `تقدم شركة Movers Packer Riyadh خدمات نقل عفش رياض المتكاملة في ${s.arName} (${s.zoneAr}) للأسر والشركات والمجمعات السكنية.`,
-      `يمتاز فريقنا بمعرفة دقيقة بشوارع ${s.arName} ومحيط ${s.roads[0]} لضمان وصول الدينا المقفلة بسهولة وتنفيذ الفك والتغليف والتركيب في نفس اليوم.`,
+      s.localContextAr,
     ],
   },
   keyRoads: s.roads,
@@ -107,6 +109,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     metaTitleAr: "نقل عفش حي الملز بالرياض | دينا نقل عفش مع الفك والتركيب",
     keywordNoteEn:
       "Need a reliable mover packer in Malaz, Riyadh? Movers Packer Riyadh offers 25-minute dispatch, house shifting, office relocation, and enclosed Dyna trucks. Call +966 53 047 4908.",
+    localContextEn:
+      "As one of Riyadh's historic residential and administrative hubs near King Abdullah Park and Prince Faisal bin Fahd Stadium, Al Malaz features multi-story family apartments and older compounds with narrower inner lanes. Our 4.5m closed Dyna trucks navigate Al Malaz effortlessly with stair-carrying harnesses and corner guards.",
+    localContextAr:
+      "يُعد حي الملز من أعرق أحياء وسط الرياض بالقرب من منتزه الملك عبدالله واستاد الأمير فيصل بن فهد، ويتميز بعمائر الشقق العائلية والشوارع الداخلية الحيوية. نوفر دينا مقفلة 4.5 متر مناسبة تماماً لشوارع الملز مع حماية كاملة للسلالم والمداخل.",
   },
   {
     slug: "kafd",
@@ -120,6 +126,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     price: "450 - 1,400 SAR",
     duration: "3 - 6 Hours",
     metaTitleEn: "Office & Luxury Movers in KAFD Riyadh | Movers Packer Riyadh",
+    localContextEn:
+      "Relocating within King Abdullah Financial District (KAFD) requires strict tower loading-dock scheduling, service-elevator padding, and security gate passes. We coordinate directly with building management for after-hours corporate office moves and luxury executive apartments.",
+    localContextAr:
+      "يتطلب النقل داخل مركز الملك عبدالله المالي (كافد) تنسيقاً مسبقاً لتصاريح الدخول ومصاعد الخدمة وحماية الممرات الرخامية. ننسق مباشرة مع إدارات الأبراج لتنفيذ نقل المكاتب والشقق التنفيذية دون أي عوائق.",
   },
   {
     slug: "al-sulai",
@@ -132,6 +142,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "فلل سكنية، مستودعات، شقق، ومنشآت تجارية",
     price: "350 - 900 SAR",
     duration: "3 - 5 Hours",
+    localContextEn:
+      "Bordering the Eastern Ring Road and major logistics corridors, Al Sulai combines spacious family villas with commercial warehouses and showrooms. We deploy both residential moving crews and 6m Jumbo Dyna trucks for bulky furniture and commercial stock.",
+    localContextAr:
+      "يجمع حي السلي شرق الرياض بين الفلل العائلية الواسعة والمستودعات والمعارض التجارية قرب الدائري الشرقي. نوفر شاحنات دينا جامبو 6 متر لنقل الأثاث المنزلي والتجاري بسرعة وأمان.",
   },
   {
     slug: "al-naseem",
@@ -144,6 +158,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "منازل عائلية، دبلكسات، وعمائر شقق سكنية",
     price: "350 - 800 SAR",
     duration: "2.5 - 4.5 Hours",
+    localContextEn:
+      "Al Naseem East and West along Khurais Road are bustling family neighborhoods with multi-unit apartment buildings and duplexes. Our crews bring extra 3-ply cartons, sofa stretch wraps, and Split AC technicians for fast same-day household shifting.",
+    localContextAr:
+      "يضم حي النسيم الشرقي والغربي على امتداد طريق خريص كثافة سكنية عالية من الشقق والدبلكسات. يجهز فريقنا كراتين إضافية ولفائف سترتش وفنيي تكييف لإتمام النقل في نفس اليوم.",
   },
   {
     slug: "al-shifa",
@@ -156,6 +174,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "فلل عائلية واسعة، تاون هاوس، وشقق سكنية",
     price: "350 - 850 SAR",
     duration: "3 - 5 Hours",
+    localContextEn:
+      "Located in South Riyadh along Dirab Road, Al Shifa is known for large multi-generational villas and modern townhouses. Our villa movers handle heavy majlis seating, marble dining tables, and multi-bedroom carpentry in a single coordinated trip.",
+    localContextAr:
+      "يقع حي الشفا جنوب الرياض على طريق ديراب ويشتهر بالفلل العائلية الكبيرة والمجالس الواسعة. يتولى فريقنا فك ونقل المجالس وطاولات الرخام وغرف النوم في رحلة واحدة منظمة.",
   },
   {
     slug: "al-murabba",
@@ -168,6 +190,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "شقق سكنية، مكاتب تجارية، ومباني إدارية",
     price: "300 - 750 SAR",
     duration: "2.5 - 4 Hours",
+    localContextEn:
+      "Adjacent to the National Museum and King Abdulaziz Historical Center, Al Murabba hosts government offices, clinics, and central apartments. We schedule moves around peak traffic hours for smooth loading along King Faisal and Al Washm streets.",
+    localContextAr:
+      "يجاور حي المربع مركز الملك عبدالعزيز التاريخي ويضم مكاتب إدارية وشققاً مركزية. نجدول عمليات النقل في المربع خارج أوقات الذروة لضمان سرعة التحميل عبر طريق الملك فيصل والوشم.",
   },
   {
     slug: "diriyah",
@@ -180,6 +206,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "فلل فاخرة، مجمعات سكنية، وقصور عائلية",
     price: "450 - 1,300 SAR",
     duration: "3 - 6 Hours",
+    localContextEn:
+      "Diriyah features upscale Najdi-inspired luxury villas, gated compounds, and heritage estates near Bujairi Terrace. Our white-glove team uses custom wooden crating for chandeliers, antiques, and stone tables alongside silent hydraulic dollies.",
+    localContextAr:
+      "تتميز الدرعية بالفلل الفاخرة ذات الطراز النجدي والمجمعات السكنية الراقية قرب البجيري. نستخدم صناديق حماية خاصة للنجف والتحف والطاولات الرخامية مع عربات نقل هادئة.",
   },
   {
     slug: "al-batha",
@@ -192,6 +222,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "محلات تجارية، مكاتب، وشقق سكنية مركزية",
     price: "300 - 650 SAR",
     duration: "2 - 4 Hours",
+    localContextEn:
+      "As Riyadh's busiest commercial and residential downtown district, Al Batha requires early-morning or late-night truck access and compact closed Dyna vehicles. Our crew handles tight staircases, retail fixtures, and apartment furnishings cleanly.",
+    localContextAr:
+      "يُعد حي البطحاء من أكثر أحياء وسط الرياض نشاطاً، لذا نوفر سيارات دينا مقفلة مرنة للعمل في الصباح الباكر أو المساء لنقل الشقق والمحلات التجارية بسلاسة.",
   },
   {
     slug: "al-aziziyah",
@@ -204,6 +238,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "شقق عائلية، فلل، ومجمعات سكنية",
     price: "300 - 750 SAR",
     duration: "2.5 - 4.5 Hours",
+    localContextEn:
+      "Al Aziziyah in South Riyadh offers wide residential avenues and family apartment complexes near the Southern Ring Road. We provide affordable fixed-rate house shifting packages with full bedroom dismantling and Split AC reinstallation.",
+    localContextAr:
+      "يتميز حي العزيزية جنوب الرياض بشوارعه الفسيحة ومجمعاته السكنية قرب الدائري الجنوبي. نقدم باقات نقل عفش رياض اقتصادية وثابتة شاملة الفك والتركيب وصيانة المكيفات.",
   },
   {
     slug: "al-faisaliyyah",
@@ -216,6 +254,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "شقق سكنية، منازل عائلية، ومباني تجارية",
     price: "300 - 700 SAR",
     duration: "2.5 - 4 Hours",
+    localContextEn:
+      "Positioned near Al Kharj Road and the Southern Ring Road, Al Faisaliyyah connects residential blocks with commercial hubs. Our rapid-dispatch trucks reach Al Faisaliyyah in 20 minutes for same-day home or office moves.",
+    localContextAr:
+      "يربط حي الفيصلية بين طريق الخرج والدائري الجنوبي، وتصل شاحناتنا المقفلة إليه خلال 20 دقيقة لتنفيذ نقل الشقق والمكاتب في نفس اليوم.",
   },
   {
     slug: "al-mansourah",
@@ -228,6 +270,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "شقق سكنية وعمائر عائلية",
     price: "300 - 700 SAR",
     duration: "2.5 - 4 Hours",
+    localContextEn:
+      "Al Mansourah is a well-established South Riyadh neighborhood with dense family apartment buildings. Our crew arrives equipped with heavy-duty stair trolleys, wardrobe boxes, and bubble wrap to protect appliances and furniture.",
+    localContextAr:
+      "يضم حي المنصورة جنوب الرياض عمائر سكنية عائلية متعددة الأدوار، لذا يجهز فريقنا عربات صعود السلالم وكراتين الملابس والتغليف الفقاعي لحماية الأجهزة والأثاث.",
   },
   {
     slug: "al-hamra",
@@ -240,6 +286,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "فلل حديثة، دبلكسات، وشقق راقية",
     price: "400 - 950 SAR",
     duration: "3 - 5 Hours",
+    localContextEn:
+      "Al Hamra in Northeast Riyadh features modern villas and upscale apartments along King Abdullah Road and Al Hasan Bin Ali Street. Our carpenters specialize in IKEA, Italian, and Turkish sliding wardrobes common in Al Hamra homes.",
+    localContextAr:
+      "يشتهر حي الحمراء شمال شرق الرياض بالفلل الحديثة والشقق الراقية على امتداد طريق الملك عبدالله، ويتخصص نجارونا في فك وتركيب غرف ايكيا والغرف الإيطالية والتركية.",
   },
   {
     slug: "al-yarmuk",
@@ -252,6 +302,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "فلل سكنية حديثة، دبلكسات، ومجمعات شقق",
     price: "350 - 900 SAR",
     duration: "3 - 5 Hours",
+    localContextEn:
+      "Rapidly growing Al Yarmuk near Dammam Road is home to new residential compounds and modern duplexes. We provide clean, dust-sealed Dyna trucks and full floor protection for newly handed-over villas.",
+    localContextAr:
+      "يشهد حي اليرموك قرب طريق الدمام نمواً عمرانياً كبيراً بالفلل والدبلكسات الجديدة، ونوفر له دينا مقفلة معزولة عن الغبار مع حماية كاملة للأرضيات الحديثة.",
   },
   {
     slug: "al-qadisiyah",
@@ -264,6 +318,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "فلل ومنازل عائلية وشقق حديثة",
     price: "350 - 850 SAR",
     duration: "3 - 5 Hours",
+    localContextEn:
+      "Situated in East Riyadh along Al Sheikh Jaber Al Ahmad Al Sabah Street, Al Qadisiyah features spacious modern villas and family homes. Our crews handle full-house packing, kitchen refitting, and Split AC setup efficiently.",
+    localContextAr:
+      "يقع حي القادسية شرق الرياض على امتداد شارع الشيخ جابر الأحمد الصباح، ويتولى فريقنا فيه التغليف الشامل وفك وتركيب المطابخ والمكيفات بكفاءة عالية.",
   },
   {
     slug: "al-wurud",
@@ -276,6 +334,10 @@ const EXTRA_SEEDS: DistrictSeed[] = [
     housingAr: "فلل مركزية، شقق راقية، ومكاتب شركات",
     price: "350 - 900 SAR",
     duration: "3 - 5 Hours",
+    localContextEn:
+      "Centrally located between Olaya Street and King Fahd Road, Al Wurud blends quiet residential villas with diplomatic and corporate offices. We deliver discreet, punctual relocation with 3-layer protective wrapping.",
+    localContextAr:
+      "يقع حي الورود في قلب الرياض بين طريق العليا وطريق الملك فهد، ويجمع بين الفلل الهادئة والمكاتب الدبلوماسية والشركات، ونقدم فيه خدمة نقل دقيقة ومنظمة.",
   },
 ];
 

@@ -4,6 +4,7 @@ import React, { useState } from "react";
 import { Phone, Clock, MapPin, Send } from "lucide-react";
 import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { useLanguage } from "@/context/LanguageContext";
+import { trackContactInteraction } from "@/lib/contactTracker";
 
 export const ContactSection: React.FC = () => {
   const { lang, t } = useLanguage();
@@ -21,6 +22,7 @@ export const ContactSection: React.FC = () => {
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
     setSubmitted(true);
+    trackContactInteraction("form", window.location.pathname);
 
     const waMsg =
       lang === "ar"

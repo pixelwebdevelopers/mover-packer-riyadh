@@ -6,6 +6,7 @@ import { RiyadhDistricts } from "@/components/RiyadhDistricts";
 import { TrustSection } from "@/components/TrustSection";
 import { FleetSection } from "@/components/FleetSection";
 import { Testimonials } from "@/components/Testimonials";
+import { SeoContentSection } from "@/components/SeoContentSection";
 import { FaqSection } from "@/components/FaqSection";
 import { ContactSection } from "@/components/ContactSection";
 
@@ -36,7 +37,10 @@ export default function HomePage() {
       {/* 8. Verified Riyadh Customer Testimonials */}
       <Testimonials />
 
-      {/* 9. SEO & AEO FAQ Accordion */}
+      {/* 9. SEO & AEO Relocation Guide, Pricing & 16 Governorates */}
+      <SeoContentSection />
+
+      {/* 10. SEO & AEO FAQ Accordion */}
       <FaqSection />
 
       {/* 10. Direct Dispatch & Instant WhatsApp Quote */}

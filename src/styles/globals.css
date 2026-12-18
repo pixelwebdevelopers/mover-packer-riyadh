@@ -69,50 +69,61 @@
   box-shadow: 0 20px 35px -10px rgba(0, 43, 73, 0.14), 0 10px 15px -5px rgba(0, 43, 73, 0.06);
 }
 
-/* Smooth Infinite Marquee */
-@keyframes marqueeScroll {
+/* Smooth Endless Infinite Marquee (works identically on Mobile, Desktop, LTR & RTL) */
+@keyframes marqueeEndless {
   0% {
-    transform: translateX(0%);
+    transform: translate3d(0, 0, 0);
   }
   100% {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
-@keyframes marqueeScrollRtl {
+@keyframes marqueeEndlessReverse {
   0% {
-    transform: translateX(0%);
+    transform: translate3d(-50%, 0, 0);
   }
   100% {
-    transform: translateX(50%);
+    transform: translate3d(0, 0, 0);
   }
 }
 
 .animate-marquee {
   display: flex;
+  flex-wrap: nowrap;
   width: max-content;
-  animation: marqueeScroll 32s linear infinite;
-}
-
-[dir="rtl"] .animate-marquee {
-  animation: marqueeScrollRtl 32s linear infinite;
-}
-
-.animate-marquee:hover {
-  animation-play-state: paused;
+  will-change: transform;
+  animation: marqueeEndless 30s linear infinite;
 }
 
 .animate-marquee-reverse {
   display: flex;
+  flex-wrap: nowrap;
   width: max-content;
-  animation: marqueeScrollRtl 36s linear infinite;
+  will-change: transform;
+  animation: marqueeEndlessReverse 34s linear infinite;
 }
 
-[dir="rtl"] .animate-marquee-reverse {
-  animation: marqueeScroll 36s linear infinite;
+.animate-marquee-slow {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  will-change: transform;
+  animation: marqueeEndless 55s linear infinite;
 }
 
-.animate-marquee-reverse:hover {
+.animate-marquee-slow-reverse {
+  display: flex;
+  flex-wrap: nowrap;
+  width: max-content;
+  will-change: transform;
+  animation: marqueeEndlessReverse 60s linear infinite;
+}
+
+.animate-marquee:hover,
+.animate-marquee-reverse:hover,
+.animate-marquee-slow:hover,
+.animate-marquee-slow-reverse:hover {
   animation-play-state: paused;
 }
 

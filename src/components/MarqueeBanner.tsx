@@ -4,7 +4,6 @@ import React from "react";
 import {
   Truck,
   ShieldCheck,
-  Clock,
   Wrench,
   Package,
   Phone,
@@ -17,6 +16,7 @@ import { SITE_CONFIG } from "@/config/site";
 
 export const MarqueeBanner: React.FC = () => {
   const { lang } = useLanguage();
+  const itemDir = lang === "ar" ? "rtl" : "ltr";
 
   const serviceItemsEn = [
     { icon: Truck, text: "MOVERS AND PACKERS IN RIYADH" },
@@ -99,39 +99,61 @@ export const MarqueeBanner: React.FC = () => {
   const services = lang === "ar" ? serviceItemsAr : serviceItemsEn;
   const locations = lang === "ar" ? locationsAr : locationsEn;
 
+  const renderServiceGroup = (prefix: string) => (
+    <div className="flex shrink-0 items-center gap-6 sm:gap-8 pr-6 sm:pr-8">
+      {services.map((item, idx) => {
+        const Icon = item.icon;
+        return (
+          <div
+            key={`${prefix}-${idx}`}
+            dir={itemDir}
+            className="inline-flex items-center gap-2 text-xs sm:text-sm font-black tracking-wide whitespace-nowrap"
+          >
+            <Icon className="w-4 h-4 text-[#07172C] flex-shrink-0" />
+            <span>{item.text}</span>
+            <span className="w-1.5 h-1.5 rounded-full bg-[#07172C]/40 ms-3" />
+          </div>
+        );
+      })}
+    </div>
+  );
+
+  const renderLocationGroup = (prefix: string) => (
+    <div className="flex shrink-0 items-center gap-3 sm:gap-4 pr-3 sm:pr-4">
+      {locations.map((loc, idx) => (
+        <div
+          key={`${prefix}-${idx}`}
+          dir={itemDir}
+          className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0E294B] border border-white/15 text-xs font-bold text-slate-100 whitespace-nowrap"
+        >
+          <MapPin className="w-3 h-3 text-[#FBB017] flex-shrink-0" />
+          <span>{loc}</span>
+        </div>
+      ))}
+    </div>
+  );
+
   return (
-    <div className="relative w-full z-20 overflow-hidden">
+    <div className="relative w-full z-20 overflow-hidden block">
       {/* Row 1: Amber Gold High-Contrast Service Ticker */}
-      <div className="bg-[#FBB017] text-[#07172C] py-2.5 overflow-hidden border-y border-[#E09800]">
-        <div className="animate-marquee flex items-center gap-8 whitespace-nowrap">
-          {services.concat(services).map((item, idx) => {
-            const Icon = item.icon;
-            return (
-              <div
-                key={idx}
-                className="inline-flex items-center gap-2 text-xs sm:text-sm font-black tracking-wide"
-              >
-                <Icon className="w-4 h-4 text-[#07172C] flex-shrink-0" />
-                <span>{item.text}</span>
-                <span className="w-1.5 h-1.5 rounded-full bg-[#07172C]/40 ms-4" />
-              </div>
-            );
-          })}
+      <div
+        dir="ltr"
+        className="w-full bg-[#FBB017] text-[#07172C] py-2.5 overflow-hidden border-y border-[#E09800]"
+      >
+        <div className="animate-marquee">
+          {renderServiceGroup("s1")}
+          {renderServiceGroup("s2")}
         </div>
       </div>
 
       {/* Row 2: Midnight Navy Districts & Governorates Ticker */}
-      <div className="bg-[#07172C] text-slate-200 py-2.5 overflow-hidden border-b border-white/10">
-        <div className="animate-marquee-reverse flex items-center gap-4 whitespace-nowrap">
-          {locations.concat(locations).map((loc, idx) => (
-            <div
-              key={idx}
-              className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full bg-[#0E294B] border border-white/10 text-xs font-bold text-slate-100"
-            >
-              <MapPin className="w-3 h-3 text-[#FBB017] flex-shrink-0" />
-              <span>{loc}</span>
-            </div>
-          ))}
+      <div
+        dir="ltr"
+        className="w-full bg-[#07172C] text-slate-200 py-2.5 overflow-hidden border-b border-white/10"
+      >
+        <div className="animate-marquee-reverse">
+          {renderLocationGroup("l1")}
+          {renderLocationGroup("l2")}
         </div>
       </div>
     </div>

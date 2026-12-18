@@ -1,36 +1,41 @@
+"use client";
+
 import React from "react";
+import { usePathname } from "next/navigation";
 import { SITE_CONFIG } from "@/config/site";
+import { translations } from "@/translations/content";
 
 export const StructuredData: React.FC = () => {
+  const pathname = usePathname() || "/";
+  const isAr = pathname === "/ar" || pathname.startsWith("/ar/");
+  const t = isAr ? translations.ar : translations.en;
+
   const masterGraph = {
     "@context": "https://schema.org",
     "@graph": [
-      // 1. WebSite Entity (Google Site Name Specification)
       {
         "@type": "WebSite",
         "@id": `${SITE_CONFIG.baseUrl}/#website`,
         "url": SITE_CONFIG.baseUrl,
-        "name": "Movers Packer Riyadh",
+        "name": isAr ? "نقل عفش رياض - Movers Packer Riyadh" : "Movers Packer Riyadh",
         "alternateName": [
           "نقل عفش رياض",
           "Movers and Packers in Riyadh",
           "شركة نقل عفش بالرياض",
           "دينا نقل عفش رياض",
-          "شركة نقل اثاث بالرياض"
         ],
-        "description":
-          "Movers Packer Riyadh provides 24/7 house shifting, villa movers, office relocation, and furniture moving and packing across all Riyadh districts and Riyadh Province governorates.",
-        "inLanguage": ["en-US", "ar-SA"],
+        "description": isAr
+          ? "شركة نقل عفش رياض للمنازل والفلل والمكاتب مع الفك والتركيب والتغليف الثلاثي وتغطية 20 حياً و16 محافظة."
+          : "Movers Packer Riyadh provides 24/7 house shifting, villa movers, office relocation, and furniture moving and packing across all Riyadh districts and governorates.",
+        "inLanguage": isAr ? "ar-SA" : "en-US",
         "publisher": {
-          "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`
-        }
+          "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`,
+        },
       },
-
-      // 2. LocalBusiness / MovingCompany Entity (Main Authority Grounding)
       {
         "@type": ["MovingCompany", "LocalBusiness"],
         "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`,
-        "name": "Movers Packer Riyadh - نقل عفش رياض",
+        "name": isAr ? "نقل عفش رياض | Movers Packer Riyadh" : "Movers Packer Riyadh",
         "legalName": SITE_CONFIG.legalName,
         "alternateName": [
           "نقل عفش رياض",
@@ -41,17 +46,17 @@ export const StructuredData: React.FC = () => {
           "Furniture Moving and Packing Riyadh",
           "Olaya Mover Packer",
           "Mover Packer in Malaz",
-          "Mover Packer in Narjis"
+          "Mover Packer in Narjis",
         ],
         "image": `${SITE_CONFIG.baseUrl}/images/hero-movers.jpg`,
         "logo": {
           "@type": "ImageObject",
           "url": `${SITE_CONFIG.baseUrl}/images/logo.webp`,
           "width": "512",
-          "height": "512"
+          "height": "512",
         },
         "telephone": `+${SITE_CONFIG.phoneRaw}`,
-        "url": SITE_CONFIG.baseUrl,
+        "url": isAr ? `${SITE_CONFIG.baseUrl}/ar` : SITE_CONFIG.baseUrl,
         "priceRange": "$$",
         "currenciesAccepted": "SAR",
         "paymentAccepted": "Cash, Credit Card, Bank Transfer, Mada, STC Pay",
@@ -61,39 +66,20 @@ export const StructuredData: React.FC = () => {
           "addressLocality": SITE_CONFIG.location.city,
           "addressRegion": SITE_CONFIG.location.region,
           "postalCode": SITE_CONFIG.location.postalCode,
-          "addressCountry": "SA"
+          "addressCountry": "SA",
         },
         "geo": {
           "@type": "GeoCoordinates",
           "latitude": SITE_CONFIG.location.lat,
-          "longitude": SITE_CONFIG.location.lng
+          "longitude": SITE_CONFIG.location.lng,
         },
-        "hasMap": "https://maps.google.com/?q=Riyadh+Saudi+Arabia",
-        // Knowledge Graph Entity Disambiguation (Princeton/Georgia Tech GEO benchmark)
-        "sameAs": [
-          "https://www.wikidata.org/wiki/Q3692", // Riyadh entity
-          "https://en.wikipedia.org/wiki/Riyadh",
-          "https://www.wikidata.org/wiki/Q1148810", // Moving company entity
-          "https://en.wikipedia.org/wiki/Moving_company",
-          "https://www.wikidata.org/wiki/Q858" // Saudi Arabia entity
-        ],
-        "knowsAbout": [
-          "Residential Villa Relocation",
-          "Apartment Moving",
-          "IKEA Furniture Assembly & Disassembly",
-          "Master Carpentry",
-          "Split AC Removal and Installation",
-          "Freon Gas Preservation",
-          "Heavy-Duty Multi-Layer Protective Packing",
-          "Closed Dyna Moving Trucks",
-          "Jumbo 6-Meter Dyna Cargo Transport",
-          "Intercity Relocation Across Saudi Arabia",
-          "نقل عفش بالرياض",
-          "شركة نقل اثاث بالرياض",
-          "فك وتركيب غرف نوم وايكيا",
-          "تغليف كرتوني وفقاعي أصلي",
-          "دينا نقل عفش مقفلة"
-        ],
+        "aggregateRating": {
+          "@type": "AggregateRating",
+          "ratingValue": "4.9",
+          "reviewCount": "950",
+          "bestRating": "5",
+          "worstRating": "1",
+        },
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
@@ -104,207 +90,53 @@ export const StructuredData: React.FC = () => {
               "Thursday",
               "Friday",
               "Saturday",
-              "Sunday"
+              "Sunday",
             ],
             "opens": "00:00",
-            "closes": "23:59"
-          }
+            "closes": "23:59",
+          },
         ],
         "areaServed": [
+          { "@type": "City", "name": "Riyadh" },
+          { "@type": "Place", "name": "Al Olaya" },
+          { "@type": "Place", "name": "Al Malaz" },
+          { "@type": "Place", "name": "Al Narjis" },
+          { "@type": "Place", "name": "King Abdullah Financial District (KAFD)" },
+          { "@type": "Place", "name": "Al Yasmin" },
+          { "@type": "Place", "name": "Al Sahafa" },
+          { "@type": "Place", "name": "Al Rawdah" },
+          { "@type": "Place", "name": "Diriyah" },
+          { "@type": "Place", "name": "Al Sulai" },
+          { "@type": "Place", "name": "Al Naseem" },
+          { "@type": "Place", "name": "Al Shifa" },
+          { "@type": "Place", "name": "Al Murabba" },
+          { "@type": "Place", "name": "Al Batha" },
+          { "@type": "Place", "name": "Al Aziziyah" },
+          { "@type": "Place", "name": "Al Faisaliyyah" },
+          { "@type": "Place", "name": "Al Mansourah" },
+          { "@type": "Place", "name": "Al Hamra" },
+          { "@type": "Place", "name": "Al Yarmuk" },
+          { "@type": "Place", "name": "Al Qadisiyah" },
+          { "@type": "Place", "name": "Al Wurud" },
           {
-            "@type": "City",
-            "name": "Riyadh",
-            "sameAs": "https://en.wikipedia.org/wiki/Riyadh"
+            "@type": "AdministrativeArea",
+            "name": "Riyadh Province: Al Kharj, Ad Diriyah, Al Majma'ah, Ad Dawadimi, Al Quway'iyah, Afif, Al Zulfi, Shaqra, Hawtat Bani Tamim, Al Aflaj, Wadi ad-Dawasir, Al Hariq, Al Muzahimiyah, Rumah, Thadiq, Huraymila",
           },
-          { "@type": "Place", "name": "Al Olaya (حي العليا)" },
-          { "@type": "Place", "name": "Al Malaz (حي الملز)" },
-          { "@type": "Place", "name": "Al Sulai (حي السلي)" },
-          { "@type": "Place", "name": "Al Naseem (حي النسيم)" },
-          { "@type": "Place", "name": "Al Shifa (حي الشفا)" },
-          { "@type": "Place", "name": "Al Rawdah (حي الروضة)" },
-          { "@type": "Place", "name": "Al Murabba (حي المربع)" },
-          { "@type": "Place", "name": "King Abdullah Financial District - KAFD (مركز الملك عبدالله المالي)" },
-          { "@type": "Place", "name": "Al Yasmin (حي الياسمين)" },
-          { "@type": "Place", "name": "Al Narjis (حي النرجس)" },
-          { "@type": "Place", "name": "Al Sahafa (حي الصحافة)" },
-          { "@type": "Place", "name": "Diriyah (الدرعية)" },
-          { "@type": "Place", "name": "Al Batha (حي البطحاء)" },
-          { "@type": "Place", "name": "Al Aziziyah (حي العزيزية)" },
-          { "@type": "Place", "name": "Al Faisaliyyah (حي الفيصلية)" },
-          { "@type": "Place", "name": "Al Mansourah (حي المنصورة)" },
-          { "@type": "Place", "name": "Al Hamra (حي الحمراء)" },
-          { "@type": "Place", "name": "Al Yarmuk (حي اليرموك)" },
-          { "@type": "Place", "name": "Al Qadisiyah (حي القادسية)" },
-          { "@type": "Place", "name": "Al Wurud (حي الورود)" },
-          { "@type": "AdministrativeArea", "name": "Riyadh Province Governorates: Al Kharj, Al Majma'ah, Ad Dawadimi, Al Zulfi, Shaqra, Al Muzahimiyah, Wadi ad-Dawasir" }
         ],
-        "hasOfferCatalog": {
-          "@type": "OfferCatalog",
-          "name": "قائمة باقات وخدمات نقل العفش بالرياض",
-          "itemListElement": [
-            {
-              "@type": "Offer",
-              "name": "Studio / 1-Bedroom Flat Moving",
-              "description": "دينا مقفلة + عمال تحميل + فك وتركيب سرير ودولاب",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "price": "350",
-                "minPrice": "300",
-                "maxPrice": "450",
-                "priceCurrency": "SAR"
-              }
-            },
-            {
-              "@type": "Offer",
-              "name": "2-Bedroom Apartment Moving",
-              "description": "دينا مقفلة 4.5م + 3 عمال + نجار فك وتركيب غرف نوم ومطابخ",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "price": "550",
-                "minPrice": "450",
-                "maxPrice": "650",
-                "priceCurrency": "SAR"
-              }
-            },
-            {
-              "@type": "Offer",
-              "name": "3-Bedroom Apartment Moving",
-              "description": "دينا مقفلة أو اثنتين + 4 عمال + نجار متخصص + تغليف للأثاث الحساس",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "price": "800",
-                "minPrice": "650",
-                "maxPrice": "950",
-                "priceCurrency": "SAR"
-              }
-            },
-            {
-              "@type": "Offer",
-              "name": "Full Villa Relocation Service",
-              "description": "أسطول دينا مقفلة + طاقم نجارين وعمال متكامل + تغليف شامل وضمان",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "price": "2000",
-                "minPrice": "1500",
-                "maxPrice": "2800",
-                "priceCurrency": "SAR"
-              }
-            },
-            {
-              "@type": "Offer",
-              "name": "Split AC Removal & Installation",
-              "description": "فني تكييف متخصص لفك وتركيب مكيفات سبليت مع حبس الفريون",
-              "priceSpecification": {
-                "@type": "PriceSpecification",
-                "price": "150",
-                "minPrice": "120",
-                "maxPrice": "180",
-                "priceCurrency": "SAR"
-              }
-            }
-          ]
-        }
       },
-
-      // 3. HowTo Entity (Answer Engine Optimization for "How to move" queries)
-      {
-        "@type": "HowTo",
-        "@id": `${SITE_CONFIG.baseUrl}/#howto-relocation`,
-        "name": "كيف يتم نقل العفش في الرياض (بروتوكول الـ 4 خطوات) | How Moving Works in Riyadh",
-        "description": "البروتوكول المنظم لنقل الأثاث المنزلي والمكتبي بالرياض مع الحماية التامة والضمان ضد الخدش والكسر.",
-        "totalTime": "PT5H",
-        "estimatedCost": {
-          "@type": "MonetaryAmount",
-          "currency": "SAR",
-          "value": "550"
-        },
-        "supply": [
-          { "@type": "HowToSupply", "name": "رولات تغليف فقاعي هوائي مضاد للصدمات" },
-          { "@type": "HowToSupply", "name": "كراتين نقل سميكة متعددة الأحجام مقواة 3 طبقات" },
-          { "@type": "HowToSupply", "name": "بلاستيك سترتش رول حراري عازل للغبار" },
-          { "@type": "HowToSupply", "name": "بطانيات قماشية مبطنة للشاحنة" }
-        ],
-        "tool": [
-          { "@type": "HowToTool", "name": "دريل ومفكات لاسلكية متخصصة لفك غرف النوم وايكيا" },
-          { "@type": "HowToTool", "name": "تروليات وعربات هيدروليكية لنقل الأجهزة الثقيلة" },
-          { "@type": "HowToTool", "name": "أحزمة تثبيت مشدودة داخل شاحنة الدينا" }
-        ],
-        "step": [
-          {
-            "@type": "HowToStep",
-            "position": 1,
-            "name": "المعاينة وتحديد السعر الثابت",
-            "text": "يتم إرسال صور العفش وتفاصيل السكن عبر الواتساب لتحديد الحجم المطلوب وعدد سيارات الدينا والعمالة، مع تسعيرة نهائية ملزمة خالية من أي رسوم خفية."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 2,
-            "name": "الفك الدقيق والتغليف الاحترافي الثلاثي",
-            "text": "يقوم نجارون محترفون بفك الدواليب والأسرة والمطابخ، وتغليف كل قطعة بالبابلز والكرتون المقوى والسترتش لحمايتها من الغبار والخدش."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 3,
-            "name": "التحميل الآمن والنقل في دينا مقفلة",
-            "text": "رص الأثاث بنظام هندسي داخل دينا صندوق مقفل ونظيف مع تثبيته بأحزمة خاصة والانطلاق الآمن للمسكن الجديد."
-          },
-          {
-            "@type": "HowToStep",
-            "position": 4,
-            "name": "إعادة التركيب وضبط الميزان والتسليم",
-            "text": "إعادة تركيب غرف النوم والمطابخ والمكيفات والستائر في المواقع المحددة وضبط ميزان الأبواب وتسليم المنزل جاهزاً للسكن."
-          }
-        ]
-      },
-
-      // 4. FAQPage Entity (Direct Extraction for Perplexity, ChatGPT & Google AI Overviews)
       {
         "@type": "FAQPage",
-        "@id": `${SITE_CONFIG.baseUrl}/#faq`,
-        "mainEntity": [
-          {
-            "@type": "Question",
-            "name": "كم سعر نقل العفش داخل الرياض لعام 2026؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "يبدأ سعر نقل العفش في الرياض من 300 إلى 450 ريال للاستوديو والغرفة الواحدة، ومن 450 إلى 650 ريال لشقة غرفتين وصالة، ومن 650 إلى 950 ريال لشقة 3 غرف وصالة، ويبدأ من 1,500 إلى 2,800+ ريال للفلل الكبيرة. السعر يشمل سيارة دينا مقفلة، عمال تحميل مدربين، ونجار فك وتركيب."
-            }
+        "@id": `${SITE_CONFIG.baseUrl}${isAr ? "/ar" : ""}/#faq`,
+        "mainEntity": t.faq.items.map((item) => ({
+          "@type": "Question",
+          "name": item.q,
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": item.a,
           },
-          {
-            "@type": "Question",
-            "name": "هل توفرون سيارات دينا نقل عفش مقفلة بالرياض؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نعم، جميع سيارات الأسطول لدينا هي دينا صندوق مقفل ومبطن بالكامل لحماية الأثاث والمفروشات من حرارة الشمس الشديدة، عواصف الغبار، والأمطار أثناء التنقل في شوارع الرياض وخارجها."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "هل تشمل الخدمة نجار فك وتركيب أثاث ايكيا والمطابخ؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نعم، يتضمن فريق العمل نجارين معتمدين متخصصين في فك وإعادة تركيب دواليب وأسرة ايكيا، غرف النوم الإيطالية والوطنية، والمطابخ التفصيل والجاهزة مع قص الرخام وضبط الميزان."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "كيف يتم التعامل مع مكيفات السبليت أثناء نقل العفش؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "يتولى فني تكييف معتمد عملية حبس غاز الفريون داخل وحدة الكومبروسر الخارجية قبل فك المواسير النحاسية لمنع أي تسريب، ثم يعاد تركيب المكيف وتمديد المواسير والتأكد من كفاءة التبريد في المنزل الجديد."
-            }
-          },
-          {
-            "@type": "Question",
-            "name": "هل تقدمون ضماناً ضد الخدش والكسر أثناء النقل؟",
-            "acceptedAnswer": {
-              "@type": "Answer",
-              "text": "نعم، نلتزم بتقديم ضمان كامل وسلامة تامة لجميع قطع الأثاث والأجهزة الكهربائية ضد الخدوش أو الكسر بفضل استخدام مواد تغليف أصلية عالية الكثافة وطرق تحميل مدروسة."
-            }
-          }
-        ]
-      }
-    ]
+        })),
+      },
+    ],
   };
 
   return (

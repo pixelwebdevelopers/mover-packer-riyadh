@@ -18,7 +18,7 @@ export const Footer: React.FC = () => {
   };
 
   return (
-    <footer className="bg-gradient-to-b from-[#0B2240] via-[#07172C] to-[#040E1C] text-slate-200 pt-16 pb-28 lg:pb-14 border-t-4 border-[#FBB017] relative">
+    <footer className="bg-gradient-to-b from-[#0B2240] via-[#07172C] to-[#040E1C] text-slate-200 pt-16 pb-14 border-t-4 border-[#FBB017] relative">
       <div className="max-w-7xl mx-auto px-4 sm:px-6">
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-10 sm:gap-12 pb-14 border-b border-white/10">
           {/* Column 1: Brand & Logo */}

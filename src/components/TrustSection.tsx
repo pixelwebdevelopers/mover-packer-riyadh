@@ -19,21 +19,21 @@ export const TrustSection: React.FC = () => {
           {/* Left Real Image Card (5 Cols) with Golden Accent Ribbon */}
           <div className="lg:col-span-5 relative">
             <div className="relative rounded-3xl overflow-hidden shadow-2xl border-4 border-slate-100 group">
-              <div className="relative w-full h-[420px] sm:h-[480px]">
+              <div className="relative w-full h-[380px] sm:h-[440px]">
                 <Image
                   src="/images/crew-team.jpg"
-                  alt="Professional Moving Crew in Riyadh"
+                  alt="Movers Packer Riyadh Uniformed Crew & Enclosed Truck"
                   fill
                   className="object-cover group-hover:scale-105 transition-transform duration-700"
                 />
-                <div className="absolute inset-0 bg-gradient-to-t from-[#002B49]/85 via-transparent to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-[#07172C]/85 via-transparent to-transparent" />
               </div>
 
               {/* Trust Badge Overlay */}
-              <div className="absolute bottom-6 left-6 right-6 p-5 rounded-2xl bg-[#001D33]/90 backdrop-blur-md shadow-2xl border border-slate-700/80 text-white">
+              <div className="absolute bottom-5 inset-x-5 p-4 rounded-2xl bg-[#07172C]/92 backdrop-blur-md shadow-2xl border border-[#FBB017]/30 text-white">
                 <div className="flex items-center gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-[#F5A623]/20 flex items-center justify-center flex-shrink-0">
-                    <Award className="w-7 h-7 text-[#F5A623]" />
+                  <div className="w-11 h-11 rounded-xl bg-[#FBB017] flex items-center justify-center flex-shrink-0">
+                    <Award className="w-6 h-6 text-[#07172C]" />
                   </div>
                   <div>
                     <h4 className="font-black text-sm text-white">
@@ -51,7 +51,7 @@ export const TrustSection: React.FC = () => {
           {/* Right Content & 4 Guarantees (7 Cols) */}
           <div className="lg:col-span-7 space-y-6">
             <div className="space-y-2.5">
-              <span className="inline-block text-xs uppercase tracking-wider font-extrabold text-[#002B49] bg-blue-50 px-4 py-1.5 rounded-full border border-blue-200">
+              <span className="inline-block text-xs uppercase tracking-wider font-extrabold text-[#9A6000] bg-[#FFF8E7] px-4 py-1.5 rounded-full border border-[#FBB017]/40">
                 {lang === "ar" ? "لماذا يثق بنا أهل الرياض؟" : "Why Riyadh Residents Choose Us"}
               </span>
               <h2 className="text-3xl sm:text-4xl md:text-5xl font-black text-slate-900 leading-tight">

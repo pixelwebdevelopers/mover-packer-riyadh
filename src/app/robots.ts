@@ -7,6 +7,7 @@ export default function robots(): MetadataRoute.Robots {
       {
         userAgent: "*",
         allow: "/",
+        disallow: ["/count", "/api/"],
       },
       // Explicit permission for generative engine & answer engine crawlers (AEO / GEO)
       {
