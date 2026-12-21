@@ -33,6 +33,22 @@ export const StructuredData: React.FC = () => {
         },
       },
       {
+        "@type": "WebPage",
+        "@id": `${SITE_CONFIG.baseUrl}${isAr ? "/ar" : ""}/#webpage`,
+        "url": `${SITE_CONFIG.baseUrl}${isAr ? "/ar" : ""}`,
+        "name": isAr ? "نقل عفش رياض | Movers Packer Riyadh" : "Movers Packer Riyadh | Movers and Packers in Riyadh",
+        "inLanguage": isAr ? "ar-SA" : "en-US",
+        "isPartOf": { "@id": `${SITE_CONFIG.baseUrl}/#website` },
+        "about": { "@id": `${SITE_CONFIG.baseUrl}/#movingcompany` },
+        "primaryImageOfPage": {
+          "@type": "ImageObject",
+          "url": `${SITE_CONFIG.baseUrl}/images/hero-movers.jpg`,
+          "width": 1200,
+          "height": 630,
+        },
+        "thumbnailUrl": `${SITE_CONFIG.baseUrl}/images/hero-movers.jpg`,
+      },
+      {
         "@type": ["MovingCompany", "LocalBusiness"],
         "@id": `${SITE_CONFIG.baseUrl}/#movingcompany`,
         "name": isAr ? "نقل عفش رياض | Movers Packer Riyadh" : "Movers Packer Riyadh",
@@ -79,6 +95,45 @@ export const StructuredData: React.FC = () => {
           "reviewCount": "950",
           "bestRating": "5",
           "worstRating": "1",
+        },
+        "hasOfferCatalog": {
+          "@type": "OfferCatalog",
+          "name": isAr ? "باقات نقل عفش رياض" : "Riyadh Moving & Packing Packages",
+          "itemListElement": [
+            {
+              "@type": "Offer",
+              "name": isAr ? "نقل استوديو أو غرفة واحدة" : "Studio / 1-Bedroom House Shifting",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "350",
+                "minPrice": "300",
+                "maxPrice": "450",
+                "priceCurrency": "SAR",
+              },
+            },
+            {
+              "@type": "Offer",
+              "name": isAr ? "نقل شقة غرفتين وصالة" : "2-Bedroom Apartment Moving",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "550",
+                "minPrice": "450",
+                "maxPrice": "680",
+                "priceCurrency": "SAR",
+              },
+            },
+            {
+              "@type": "Offer",
+              "name": isAr ? "نقل فيلا كاملة بالرياض" : "Full Villa Movers & Packers Riyadh",
+              "priceSpecification": {
+                "@type": "PriceSpecification",
+                "price": "2000",
+                "minPrice": "1500",
+                "maxPrice": "2800",
+                "priceCurrency": "SAR",
+              },
+            },
+          ],
         },
         "openingHoursSpecification": [
           {

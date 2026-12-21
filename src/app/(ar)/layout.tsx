@@ -22,9 +22,9 @@ const tajawal = Tajawal({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.baseUrl),
-  title: "Movers Packer Riyadh | House, Villa & Office Shifting",
+  title: "نقل عفش رياض | شركة Movers Packer Riyadh لنقل وتغليف الأثاث",
   description:
-    "Trusted movers and packers in Riyadh for house shifting, villa relocation, office moving & furniture packing. Insured closed Dyna trucks. Call +966 53 047 4908.",
+    "أفضل شركة نقل عفش رياض للمنازل والفلل والمكاتب. فك وتركيب غرف النوم والمطابخ، تغليف ثلاثي، ودينا مقفلة لجميع أحياء ومحافظات الرياض. اتصل: +966 53 047 4908.",
   authors: [{ name: "Movers Packer Riyadh" }],
   creator: "Movers Packer Riyadh",
   publisher: "Movers Packer Riyadh",
@@ -33,28 +33,28 @@ export const metadata: Metadata = {
     address: true,
     email: true,
   },
-  alternates: getLanguageAlternates("", "en"),
+  alternates: getLanguageAlternates("", "ar"),
   openGraph: {
-    title: "Movers Packer Riyadh | Movers and Packers in Riyadh",
+    title: "نقل عفش رياض | Movers Packer Riyadh لنقل الأثاث بأمان",
     description:
-      "24/7 house shifting, villa movers, office relocation & furniture moving and packing in Riyadh with master carpenters and enclosed Dyna trucks. Call +966 53 047 4908.",
-    url: SITE_CONFIG.baseUrl,
-    siteName: "Movers Packer Riyadh",
-    locale: "en_US",
+      "خدمة نقل عفش رياض 24 ساعة في العليا، الملز، النرجس، الياسمين وكافة أحياء ومحافظات الرياض مع ضمان شامل.",
+    url: `${SITE_CONFIG.baseUrl}/ar`,
+    siteName: "نقل عفش رياض",
+    locale: "ar_SA",
     type: "website",
     images: [
       {
         url: "/images/hero-movers.jpg",
         width: 1200,
         height: 630,
-        alt: "Movers Packer Riyadh Relocation Crew & Enclosed Dyna Truck",
+        alt: "نقل عفش رياض - دينا نقل الأثاث وفريق العمل",
       },
     ],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Movers Packer Riyadh | 24/7 Movers & Packers",
-    description: "Reliable house shifting, villa movers, and office relocation across all Riyadh districts and governorates.",
+    title: "نقل عفش رياض | دينا نقل أثاث مع الفك والتركيب",
+    description: "نقل عفش رياض باحترافية عالية وأسعار تنافسية في جميع الأحياء والمحافظات.",
     images: ["/images/hero-movers.jpg"],
   },
   robots: {

@@ -23,9 +23,11 @@ export function generateMetadata({ params }: PageProps): Metadata {
     description: district.metaDescription.en || district.metaDescription.ar,
     alternates: getLanguageAlternates(`/areas/${params.slug}`, "en"),
     openGraph: {
-      title: `${district.metaTitle.en} - ${district.metaTitle.ar}`,
+      title: district.metaTitle.en,
       description: district.metaDescription.en || district.metaDescription.ar,
       url: `${SITE_CONFIG.baseUrl}/areas/${params.slug}`,
+      siteName: SITE_CONFIG.name.en,
+      locale: "en_US",
       type: "website",
       images: [{ url: "/images/hero-movers.jpg", width: 1200, height: 630, alt: district.name.en }],
     },

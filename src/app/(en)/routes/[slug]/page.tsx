@@ -19,13 +19,15 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!route) return {};
 
   return {
-    title: `${route.metaTitle.en} | ${route.metaTitle.ar}`,
+    title: route.metaTitle.en,
     description: route.metaDescription.en || route.metaDescription.ar,
     alternates: getLanguageAlternates(`/routes/${params.slug}`, "en"),
     openGraph: {
-      title: `${route.metaTitle.en} - ${route.metaTitle.ar}`,
+      title: route.metaTitle.en,
       description: route.metaDescription.en || route.metaDescription.ar,
       url: `${SITE_CONFIG.baseUrl}/routes/${params.slug}`,
+      siteName: SITE_CONFIG.name.en,
+      locale: "en_US",
       type: "website",
       images: [{ url: "/images/hero-movers.jpg", width: 1200, height: 630, alt: route.metaTitle.en }],
     },
