@@ -6,22 +6,22 @@ import { CheckCircle2, MapPin, ShieldCheck, ArrowRight, ArrowLeft } from "lucide
 import { useLanguage } from "@/context/LanguageContext";
 
 const GOVERNORATES = [
-  { en: "Al Kharj", ar: "الخرج" },
-  { en: "Ad Diriyah", ar: "الدرعية" },
-  { en: "Al Majma'ah", ar: "المجمعة" },
-  { en: "Ad Dawadimi", ar: "الدوادمي" },
-  { en: "Al Quway'iyah", ar: "القويعية" },
-  { en: "Afif", ar: "عفيف" },
-  { en: "Al Zulfi", ar: "الزلفي" },
-  { en: "Shaqra", ar: "شقراء" },
-  { en: "Hawtat Bani Tamim", ar: "حوطة بني تميم" },
-  { en: "Al Aflaj (Layla)", ar: "الأفلاج (ليلى)" },
-  { en: "Wadi ad-Dawasir", ar: "وادي الدواسر" },
-  { en: "Al Hariq", ar: "الحريق" },
-  { en: "Al Muzahimiyah", ar: "المزاحمية" },
-  { en: "Rumah", ar: "رماح" },
-  { en: "Thadiq", ar: "ثادق" },
-  { en: "Huraymila", ar: "حريملاء" },
+  { slug: "riyadh-to-al-kharj", en: "Al Kharj", ar: "الخرج", price: "450 SAR+" },
+  { slug: "riyadh-to-ad-diriyah", en: "Ad Diriyah", ar: "الدرعية", price: "350 SAR+" },
+  { slug: "riyadh-to-al-majmaah", en: "Al Majma'ah", ar: "المجمعة", price: "650 SAR+" },
+  { slug: "riyadh-to-ad-dawadimi", en: "Ad Dawadimi", ar: "الدوادمي", price: "800 SAR+" },
+  { slug: "riyadh-to-al-quwayiyah", en: "Al Quway'iyah", ar: "القويعية", price: "650 SAR+" },
+  { slug: "riyadh-to-afif", en: "Afif", ar: "عفيف", price: "950 SAR+" },
+  { slug: "riyadh-to-al-zulfi", en: "Al Zulfi", ar: "الزلفي", price: "700 SAR+" },
+  { slug: "riyadh-to-shaqra", en: "Shaqra", ar: "شقراء", price: "450 SAR+" },
+  { slug: "riyadh-to-hawtat-bani-tamim", en: "Hawtat Bani Tamim", ar: "حوطة بني تميم", price: "450 SAR+" },
+  { slug: "riyadh-to-al-aflaj", en: "Al Aflaj (Layla)", ar: "الأفلاج (ليلى)", price: "800 SAR+" },
+  { slug: "riyadh-to-wadi-ad-dawasir", en: "Wadi ad-Dawasir", ar: "وادي الدواسر", price: "1,250 SAR+" },
+  { slug: "riyadh-to-al-hariq", en: "Al Hariq", ar: "الحريق", price: "450 SAR+" },
+  { slug: "riyadh-to-al-muzahimiyah", en: "Al Muzahimiyah", ar: "المزاحمية", price: "400 SAR+" },
+  { slug: "riyadh-to-rumah", en: "Rumah", ar: "رماح", price: "500 SAR+" },
+  { slug: "riyadh-to-thadiq", en: "Thadiq", ar: "ثادق", price: "500 SAR+" },
+  { slug: "riyadh-to-huraymila", en: "Huraymila", ar: "حريملاء", price: "450 SAR+" },
 ];
 
 export const SeoContentSection: React.FC = () => {
@@ -206,15 +206,19 @@ export const SeoContentSection: React.FC = () => {
             </Link>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-8 gap-2.5">
+          <div className="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-4 gap-2.5">
             {GOVERNORATES.map((gov) => (
-              <div
-                key={gov.en}
-                className="flex items-center gap-1.5 px-3 py-2 rounded-xl bg-white border border-slate-200 text-xs font-bold text-[#0B2240]"
+              <Link
+                key={gov.slug}
+                href={localePath(`/routes/${gov.slug}`)}
+                className="flex items-center justify-between gap-2 px-3 py-2.5 rounded-xl bg-white border border-slate-200 hover:border-[#FBB017] text-xs font-bold text-[#0B2240] transition-colors"
               >
-                <MapPin className="w-3.5 h-3.5 text-[#FBB017] shrink-0" />
-                <span className="truncate">{lang === "ar" ? gov.ar : gov.en}</span>
-              </div>
+                <span className="flex items-center gap-1.5 min-w-0">
+                  <MapPin className="w-3.5 h-3.5 text-[#FBB017] shrink-0" />
+                  <span className="truncate">{lang === "ar" ? gov.ar : gov.en}</span>
+                </span>
+                <span className="text-[10px] font-black text-[#9A6000] shrink-0">{gov.price}</span>
+              </Link>
             ))}
           </div>
 

@@ -20,6 +20,7 @@ import { Breadcrumb } from "@/components/Breadcrumb";
 import { PageHero } from "@/components/PageHero";
 import { useLanguage } from "@/context/LanguageContext";
 import { ServiceDetail } from "@/data/pagesContent";
+import { SITE_CONFIG } from "@/config/site";
 
 interface ServiceDetailTemplateProps {
   service: ServiceDetail;
@@ -42,8 +43,60 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
     { name: service.heroTitle },
   ];
 
+  const pageUrl = `${SITE_CONFIG.baseUrl}${lang === "ar" ? "/ar" : ""}/services/${service.slug}`;
+  const serviceJsonLd = {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Service",
+        "@id": `${pageUrl}#service`,
+        "name": service.heroTitle[lang],
+        "description": service.metaDescription[lang],
+        "url": pageUrl,
+        "provider": { "@id": `${SITE_CONFIG.baseUrl}/#movingcompany` },
+        "areaServed": { "@type": "City", "name": "Riyadh" },
+        "image": `${SITE_CONFIG.baseUrl}${service.image}`,
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": lang === "ar" ? "الرئيسية" : "Home",
+            "item": `${SITE_CONFIG.baseUrl}${lang === "ar" ? "/ar" : ""}`,
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": lang === "ar" ? "خدماتنا" : "Services",
+            "item": `${SITE_CONFIG.baseUrl}${lang === "ar" ? "/ar" : ""}/services`,
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": service.heroTitle[lang],
+            "item": pageUrl,
+          },
+        ],
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": service.faqs.map((faq) => ({
+          "@type": "Question",
+          "name": faq.q[lang],
+          "acceptedAnswer": { "@type": "Answer", "text": faq.a[lang] },
+        })),
+      },
+    ],
+  };
+
   return (
     <div className="min-h-screen bg-slate-50">
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(serviceJsonLd) }}
+      />
       {/* Breadcrumb Navigation */}
       <Breadcrumb items={breadcrumbItems} />
 

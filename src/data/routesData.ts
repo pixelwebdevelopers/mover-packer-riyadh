@@ -1,3 +1,5 @@
+import { GOVERNORATE_ROUTES } from "./governorateRoutes";
+
 export interface RouteDetail {
   slug: string;
   name: { en: string; ar: string };
@@ -830,4 +832,5 @@ export const ROUTES_DATA: Record<string, RouteDetail> = {
       },
     ],
   },
+  ...GOVERNORATE_ROUTES,
 };

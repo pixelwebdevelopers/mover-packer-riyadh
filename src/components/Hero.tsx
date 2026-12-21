@@ -45,11 +45,13 @@ export const Hero: React.FC = () => {
   const { lang, localePath } = useLanguage();
   const [preset, setPreset] = useState<MovePresetKey>("house");
   const [activeSlide, setActiveSlide] = useState<number>(0);
+  const [mounted, setMounted] = useState<boolean>(false);
   const phoneRaw = SITE_CONFIG.phoneRaw;
   const phoneFormatted = SITE_CONFIG.phoneFormatted;
   const ArrowIcon = lang === "ar" ? ArrowLeft : ArrowRight;
 
   useEffect(() => {
+    setMounted(true);
     const timer = setInterval(() => {
       setActiveSlide((prev) => (prev + 1) % HERO_SLIDES.length);
     }, 3500);
@@ -120,22 +122,25 @@ export const Hero: React.FC = () => {
           <div className="lg:col-span-6 lg:order-2 relative">
             <div className="relative rounded-none lg:rounded-3xl overflow-hidden border-0 lg:border-2 lg:border-[#0B2240]/15 shadow-none lg:shadow-2xl bg-[#0B2240]">
               <div className="relative h-[250px] xs:h-[280px] sm:h-[360px] lg:h-[490px] w-full">
-                {HERO_SLIDES.map((slide, idx) => (
-                  <div
-                    key={slide.src}
-                    className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
-                      idx === activeSlide ? "opacity-100 z-10" : "opacity-0 z-0"
-                    }`}
-                  >
-                    <Image
-                      src={slide.src}
-                      alt={slide.alt}
-                      fill
-                      priority={idx === 0}
-                      className="object-cover object-center"
-                    />
-                  </div>
-                ))}
+                {HERO_SLIDES.map((slide, idx) => {
+                  if (idx > 0 && !mounted) return null;
+                  return (
+                    <div
+                      key={slide.src}
+                      className={`absolute inset-0 transition-opacity duration-1000 ease-in-out ${
+                        idx === activeSlide ? "opacity-100 z-10" : "opacity-0 z-0"
+                      }`}
+                    >
+                      <Image
+                        src={slide.src}
+                        alt={slide.alt}
+                        fill
+                        priority={idx === 0}
+                        className="object-cover object-center"
+                      />
+                    </div>
+                  );
+                })}
                 <div className="hidden lg:block absolute inset-0 z-20 bg-gradient-to-t from-[#07172C]/85 via-[#07172C]/15 to-transparent pointer-events-none" />
               </div>
 
