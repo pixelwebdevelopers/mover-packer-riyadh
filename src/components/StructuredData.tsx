@@ -89,6 +89,14 @@ export const StructuredData: React.FC = () => {
           "latitude": SITE_CONFIG.location.lat,
           "longitude": SITE_CONFIG.location.lng,
         },
+        "sameAs": [
+          `https://wa.me/${SITE_CONFIG.phoneRaw}`,
+          "https://www.wikidata.org/wiki/Q3692",
+          "https://en.wikipedia.org/wiki/Riyadh",
+          "https://www.wikidata.org/wiki/Q1148810",
+          "https://en.wikipedia.org/wiki/Moving_company",
+          `${SITE_CONFIG.baseUrl}/llms.txt`,
+        ],
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",

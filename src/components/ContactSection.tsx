@@ -166,7 +166,15 @@ export const ContactSection: React.FC = () => {
               {lang === "ar" ? "أرسل بياناتك للحصول على تسعيرة دقيقة" : "Send Details for an Instant Booking Confirmation"}
             </h3>
 
-            <form onSubmit={handleSubmit} className="space-y-4">
+            <form
+              onSubmit={handleSubmit}
+              className="space-y-4"
+              {...({
+                toolname: "request_moving_quote",
+                tooldescription:
+                  "Submit pickup/drop-off Riyadh district and home size to request an instant moving quote from Movers Packer Riyadh.",
+              } as Record<string, string>)}
+            >
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label className="block text-xs font-bold text-slate-800 mb-1.5">

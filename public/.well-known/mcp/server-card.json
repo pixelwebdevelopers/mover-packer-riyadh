@@ -1,0 +1,40 @@
+{
+  "schema_version": "1.0",
+  "name": "Movers Packer Riyadh",
+  "version": "1.0.0",
+  "description": "Bilingual (English & Arabic) moving, packing, carpentry, Split AC, and regional relocation service in Riyadh, Saudi Arabia.",
+  "endpoint": "https://moverspackerriyadh.com/api/mcp",
+  "homepage": "https://moverspackerriyadh.com",
+  "documentation": "https://moverspackerriyadh.com/llms.txt",
+  "contact": {
+    "phone": "+966530474908",
+    "whatsapp": "https://wa.me/966530474908"
+  },
+  "capabilities": {
+    "tools": true,
+    "resources": true,
+    "prompts": false
+  },
+  "tools": [
+    {
+      "name": "get_moving_quote",
+      "description": "Calculate estimated SAR moving rates and generate a direct WhatsApp booking link for Riyadh house, villa, or office moves."
+    },
+    {
+      "name": "check_riyadh_coverage",
+      "description": "Verify 24/7 dispatch coverage and arrival time across 20 Riyadh districts and 16 Riyadh Region governorates."
+    }
+  ],
+  "resources": [
+    {
+      "uri": "https://moverspackerriyadh.com/llms.txt",
+      "name": "LLMs Summary",
+      "mimeType": "text/plain"
+    },
+    {
+      "uri": "https://moverspackerriyadh.com/sitemap.xml",
+      "name": "XML Sitemap",
+      "mimeType": "application/xml"
+    }
+  ]
+}
