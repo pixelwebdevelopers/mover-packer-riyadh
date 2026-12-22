@@ -112,6 +112,11 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link href={localePath("/blog")} className="text-slate-300 hover:text-[#FBB017] transition-colors font-medium">
+                  {lang === "ar" ? "المدونة والأدلة" : "Moving Guides"}
+                </Link>
+              </li>
+              <li>
                 <Link href={localePath("/contact")} className="text-slate-300 hover:text-[#FBB017] transition-colors font-medium">
                   {t.nav.contact}
                 </Link>
@@ -149,6 +154,21 @@ export const Footer: React.FC = () => {
               <li>
                 <Link href={localePath("/services/furniture-moving-packing-riyadh")} className="hover:text-[#FBB017] transition-colors font-medium block">
                   {lang === "ar" ? "نقل وتغليف الأثاث بالرياض" : "Furniture Moving & Packing Riyadh"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/services/dyna-pickup-riyadh")} className="hover:text-[#FBB017] transition-colors font-medium block">
+                  {lang === "ar" ? "دينا نقل عفش بالرياض ووانيت" : "Dyna & Pickup Truck Riyadh"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/areas/north-riyadh")} className="hover:text-[#FBB017] transition-colors font-medium block">
+                  {lang === "ar" ? "نقل عفش شمال الرياض" : "Movers in North Riyadh"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/areas/east-riyadh")} className="hover:text-[#FBB017] transition-colors font-medium block">
+                  {lang === "ar" ? "نقل عفش شرق الرياض" : "Movers in East Riyadh"}
                 </Link>
               </li>
               <li>

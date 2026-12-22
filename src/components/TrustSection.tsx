@@ -37,7 +37,7 @@ export const TrustSection: React.FC = () => {
                   </div>
                   <div>
                     <h4 className="font-black text-sm text-white">
-                      {lang === "ar" ? "خبرة تفوق 15 عاماً في الرياض" : "15+ Years Relocation Experience"}
+                      {lang === "ar" ? "أكثر من 100 عملية نقل ناجحة" : "100+ Completed Moves in Riyadh"}
                     </h4>
                     <p className="text-xs text-slate-300 mt-0.5">
                       {lang === "ar" ? "عمالة نظامية ومدربة على أعلى المستويات" : "Fully Certified & Trained Moving Specialists"}

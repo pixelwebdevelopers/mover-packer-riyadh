@@ -323,6 +323,14 @@ export const Header: React.FC<HeaderProps> = ({ onOpenMobileMenu }) => {
               {lang === "ar" ? "بين المدن" : "Routes"}
             </Link>
             <Link
+              href={localePath("/blog")}
+              className={`transition-colors ${
+                isActive("/blog") ? "text-[#D98A00]" : "hover:text-[#D98A00]"
+              }`}
+            >
+              {lang === "ar" ? "المدونة" : "Blog"}
+            </Link>
+            <Link
               href={localePath("/about")}
               className={`transition-colors ${
                 isActive("/about") ? "text-[#D98A00]" : "hover:text-[#D98A00]"

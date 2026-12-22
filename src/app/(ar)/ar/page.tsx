@@ -3,16 +3,16 @@ import HomePage from "../../(en)/page";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "نقل عفش رياض | شركة Movers Packer Riyadh لنقل وتغليف الأثاث",
+  title: "شركة نقل عفش بالرياض | Movers Packer Riyadh لنقل وتغليف الأثاث",
   description:
-    "أفضل خدمة نقل عفش رياض للمنازل والفلل والمكاتب. فك وتركيب غرف النوم والمطابخ، تغليف احترافي، ودينا نقل عفش مقفلة لجميع أحياء ومحافظات الرياض. اتصل: +966 53 047 4908.",
+    "أفضل شركة نقل عفش بالرياض للمنازل والفلل والمكاتب. فك وتركيب غرف النوم والمطابخ، تغليف احترافي، ودينا نقل عفش مقفلة لجميع أحياء ومحافظات الرياض. اتصل: +966 53 047 4908.",
   alternates: getLanguageAlternates("", "ar"),
   openGraph: {
-    title: "نقل عفش رياض | Movers Packer Riyadh لنقل الأثاث بأمان",
+    title: "شركة نقل عفش بالرياض | Movers Packer Riyadh لنقل الأثاث بأمان",
     description:
-      "خدمة نقل عفش رياض متكاملة 24 ساعة في العليا، الملز، النرجس، الياسمين وكافة أحياء ومحافظات الرياض مع ضمان شامل.",
+      "خدمة نقل عفش بالرياض متكاملة 24 ساعة في شمال وشرق وغرب وجنوب الرياض مع فك وتركيب وتغليف احترافي.",
     url: `${SITE_CONFIG.baseUrl}/ar`,
-    siteName: "نقل عفش رياض - Movers Packer Riyadh",
+    siteName: "شركة نقل عفش بالرياض - Movers Packer Riyadh",
     locale: "ar_SA",
     type: "website",
     images: [

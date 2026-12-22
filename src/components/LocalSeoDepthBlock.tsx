@@ -36,14 +36,14 @@ export const LocalSeoDepthBlock: React.FC<LocalSeoDepthBlockProps> = ({
             truck: "دينا مقفلة 4.5 متر",
             crew: "4 عمال + نجار متخصص",
             wrap: "تغليف ثلاثي + سترتش حراري",
-            rate: "450 – 680 ريال",
+            rate: "450 – 650 ريال",
           },
           {
             size: "شقة 3 غرف وصالة",
             truck: "دينا 6 متر أو شاحنتان",
             crew: "4-5 عمال + نجار غرف ومطابخ",
             wrap: "تغليف شامل + كراتين أواني",
-            rate: "680 – 980 ريال",
+            rate: "650 – 950 ريال",
           },
           {
             size: "فيلا كاملة (4-6 غرف)",
@@ -66,14 +66,14 @@ export const LocalSeoDepthBlock: React.FC<LocalSeoDepthBlockProps> = ({
             truck: "4.5m Closed Dyna",
             crew: "4 Movers + Master Carpenter",
             wrap: "3-Layer Wrap + Stretch Film",
-            rate: "450 – 680 SAR",
+            rate: "450 – 650 SAR",
           },
           {
             size: "3-Bedroom Apartment",
             truck: "6m Dyna or 2 Trucks",
             crew: "4–5 Crew + Kitchen Carpenter",
             wrap: "Full Wrap + Fragile Boxes",
-            rate: "680 – 980 SAR",
+            rate: "650 – 950 SAR",
           },
           {
             size: "Full Villa (4–6 BR)",

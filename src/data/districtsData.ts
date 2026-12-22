@@ -1,4 +1,5 @@
 import { EXTRA_DISTRICTS } from "./extraDistricts";
+import { REGIONAL_AREAS } from "./regionalAreas";
 
 export interface DistrictDetail {
   slug: string;
@@ -801,4 +802,5 @@ export const DISTRICTS_DATA: Record<string, DistrictDetail> = {
     ],
   },
   ...EXTRA_DISTRICTS,
+  ...REGIONAL_AREAS,
 };

@@ -64,12 +64,12 @@ export const AboutPageContent: React.FC = () => {
 
   const trustMetrics = [
     {
-      value: "15+",
-      label: { en: "Years Operating in Riyadh", ar: "عاماً من الخبرة في الرياض" },
+      value: "100+",
+      label: { en: "Completed Moves in Riyadh", ar: "عملية نقل ناجحة بالرياض" },
     },
     {
-      value: "850+",
-      label: { en: "Annual Successful Moves", ar: "عملية نقل سنوية ناجحة" },
+      value: "20+",
+      label: { en: "Riyadh Districts Covered", ar: "حي في الرياض مشمول بالخدمة" },
     },
     {
       value: "100%",
@@ -136,8 +136,8 @@ export const AboutPageContent: React.FC = () => {
 
       <PageHero
         badge={{
-          en: "15+ Years Relocation Excellence in Riyadh",
-          ar: "أكثر من 15 عاماً من الخبرة والريادة في نقل العفش بالرياض",
+          en: "Trusted Relocation Specialists in Riyadh",
+          ar: "شركة نقل عفش بالرياض — التزام وجودة وأمان",
         }}
         title={{
           en: "About Movers Packer Riyadh",
@@ -184,8 +184,8 @@ export const AboutPageContent: React.FC = () => {
 
             <h2 className="text-2xl sm:text-3xl font-black text-[#002B49] tracking-tight">
               {lang === "ar"
-                ? "خبرة 15 عاماً في خدمة بيوت ومكاتب العاصمة الرياض"
-                : "15 Years of Relocation Integrity in the Saudi Capital"}
+                ? "فريق متخصص في خدمة منازل ومكاتب الرياض"
+                : "Dedicated Crew Serving Homes & Offices Across Riyadh"}
             </h2>
 
             <p className="text-sm sm:text-base leading-relaxed text-slate-600">

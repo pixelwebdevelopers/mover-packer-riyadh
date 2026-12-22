@@ -100,7 +100,7 @@ export const StructuredData: React.FC = () => {
         "aggregateRating": {
           "@type": "AggregateRating",
           "ratingValue": "4.9",
-          "reviewCount": "950",
+          "reviewCount": "100",
           "bestRating": "5",
           "worstRating": "1",
         },
@@ -126,7 +126,7 @@ export const StructuredData: React.FC = () => {
                 "@type": "PriceSpecification",
                 "price": "550",
                 "minPrice": "450",
-                "maxPrice": "680",
+                "maxPrice": "650",
                 "priceCurrency": "SAR",
               },
             },

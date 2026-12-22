@@ -214,6 +214,63 @@ export const ServiceDetailTemplate: React.FC<ServiceDetailTemplateProps> = ({
               </div>
             </section>
 
+            {/* What Changes the Price & Service Scope Table */}
+            <section className="bg-white rounded-3xl border border-slate-200 shadow-sm overflow-hidden">
+              <div className="p-6 sm:p-8 border-b border-slate-100">
+                <h2 className="text-xl sm:text-2xl font-black text-slate-900">
+                  {lang === "ar"
+                    ? "العوامل التي تحدد السعر وما تشمله الخدمة"
+                    : "What Changes the Price & Included Scope"}
+                </h2>
+                <p className="text-xs sm:text-sm text-slate-600 mt-1">
+                  {lang === "ar"
+                    ? "نلتزم بتسعيرة ثابتة واضحة بالريال السعودي بناءً على العوامل التالية:"
+                    : "Every fixed SAR quote is calculated transparently from these 5 factors:"}
+                </p>
+              </div>
+              <div className="overflow-x-auto">
+                <table className="w-full text-start border-collapse text-xs sm:text-sm">
+                  <thead>
+                    <tr className="bg-[#F7F5F0] text-[#0B2240] border-b border-slate-200">
+                      <th className="py-3.5 px-4 font-black text-start">
+                        {lang === "ar" ? "عامل التسعير" : "Cost Factor"}
+                      </th>
+                      <th className="py-3.5 px-4 font-black text-start">
+                        {lang === "ar" ? "التأثير على السعر" : "Impact on Quote"}
+                      </th>
+                      <th className="py-3.5 px-4 font-black text-start">
+                        {lang === "ar" ? "ملاحظات التنفيذ" : "Operational Detail"}
+                      </th>
+                    </tr>
+                  </thead>
+                  <tbody className="divide-y divide-slate-100">
+                    {(lang === "ar"
+                      ? [
+                          ["حجم المنزل / عدد الغرف", "يحدد السعر الأساسي (300–2,800+ ريال)", "دينا 4.5م للشقق أو دينا جامبو 6م للفلل"],
+                          ["المصعد مقابل السلالم", "0 ريال مع المصعد / +100 ريال بدون مصعد", "عربات صعود سلالم وأحزمة رفع مبطنة"],
+                          ["فك وتركيب مكيفات سبليت", "120–160 ريال للمكيف الواحد", "فني تكييف لحبس الفريون ومنع التسريب"],
+                          ["التغليف الثلاثي الكامل", "150–350 ريال لباقة الكراتين والبابلز", "كراتين 3 طبقات + بابلز هوائي + سترتش"],
+                          ["المسافة (داخل الرياض / المحافظات)", "ثابت داخل أحياء الرياض", "تسعيرة واضحة للمحافظات الـ 16"],
+                        ]
+                      : [
+                          ["Home Size & Furniture Volume", "Sets base rate (300–2,800+ SAR)", "4.5m Closed Dyna for flats; 6m Jumbo for villas"],
+                          ["Elevator vs. Stairs Access", "0 SAR with lift / +100 SAR stairs only", "Includes stair-climbing dollies & straps"],
+                          ["Split AC Dismantle & Reinstall", "120–160 SAR per unit", "Certified HVAC tech performs Freon lock-down"],
+                          ["Full 3-Layer Packing Kit", "150–350 SAR optional bundle", "3-ply cartons, bubble wrap & stretch film"],
+                          ["Distance (City vs. Governorates)", "Flat within Riyadh 20+ districts", "Fixed highway rate for 16 governorates"],
+                        ]
+                    ).map((row, idx) => (
+                      <tr key={idx} className="hover:bg-slate-50/80">
+                        <td className="py-3.5 px-4 font-bold text-[#0B2240]">{row[0]}</td>
+                        <td className="py-3.5 px-4 font-semibold text-[#9A6000]">{row[1]}</td>
+                        <td className="py-3.5 px-4 text-slate-600">{row[2]}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            </section>
+
             {/* FAQs Accordion */}
             <section className="bg-white rounded-3xl border border-slate-200 p-6 sm:p-9 shadow-sm space-y-6">
               <h2 className="text-2xl sm:text-3xl font-black text-slate-900">

@@ -211,7 +211,19 @@ export const DistrictDetailContent: React.FC<Props> = ({ district }) => {
             <div className="bg-white p-6 sm:p-8 rounded-3xl border border-slate-200 shadow-sm space-y-4">
               <div className="relative w-full h-52 sm:h-64 rounded-2xl overflow-hidden border border-slate-100 shadow-xs">
                 <Image
-                  src="/images/fleet-dyna-medium.jpg"
+                  src={
+                    district.slug === "north-riyadh" ||
+                    district.slug === "east-riyadh" ||
+                    district.zone.en.includes("North") ||
+                    district.zone.en.includes("East")
+                      ? "/images/riyadh-north-east.jpg"
+                      : district.slug === "south-riyadh" ||
+                        district.slug === "west-riyadh" ||
+                        district.zone.en.includes("South") ||
+                        district.zone.en.includes("West")
+                      ? "/images/riyadh-south-west.jpg"
+                      : "/images/fleet-dyna-medium.jpg"
+                  }
                   alt={lang === "ar" ? `دينا نقل عفش مجهزة في ${district.name.ar}` : `Enclosed Dyna moving truck serving ${district.name.en}`}
                   fill
                   className="object-cover"

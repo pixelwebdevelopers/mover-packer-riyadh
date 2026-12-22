@@ -155,7 +155,7 @@ export const Hero: React.FC = () => {
               <div className="hidden lg:flex absolute top-5 end-5 z-30 bg-white/95 backdrop-blur-md rounded-xl px-3 py-1.5 items-center gap-1.5 shadow-lg border border-slate-200">
                 <Star className="w-3.5 h-3.5 text-[#FBB017] fill-[#FBB017]" />
                 <span className="text-xs font-black text-[#0B2240]">4.9</span>
-                <span className="text-[10px] font-bold text-slate-500">(950+)</span>
+                <span className="text-[10px] font-bold text-slate-500">(100+)</span>
               </div>
 
               <div className="hidden lg:flex absolute bottom-5 inset-x-5 z-30 bg-[#07172C]/90 backdrop-blur-md border border-white/15 rounded-2xl p-4 items-center justify-between gap-3">
@@ -192,8 +192,8 @@ export const Hero: React.FC = () => {
               <Sparkles className="w-3.5 h-3.5" />
               <span>
                 {lang === "ar"
-                  ? "نقل عفش رياض • تغطية 20 حياً و16 محافظة"
-                  : "Movers Packer Riyadh • 20+ Districts & 16 Cities"}
+                  ? "شركة نقل عفش بالرياض • تغطية شاملة للأحياء والمحافظات"
+                  : "Movers Packer Riyadh • House, Villa & Office Shifting"}
               </span>
             </div>
 
@@ -202,10 +202,10 @@ export const Hero: React.FC = () => {
               {lang === "ar" ? (
                 <>
                   <span className="relative inline-block">
-                    <span className="relative z-10">نقل عفش رياض</span>
+                    <span className="relative z-10">شركة نقل عفش بالرياض</span>
                     <span className="absolute bottom-1 inset-x-0 h-3 bg-[#FBB017]/45 -z-0 rounded-sm" />
                   </span>{" "}
-                  بأعلى معايير الأمان للمنازل والفلل والمكاتب
+                  لنقل الشقق والفلل والمكاتب مع الفك والتركيب
                 </>
               ) : (
                 <>

@@ -189,7 +189,7 @@ export const translations: Record<"en" | "ar", TranslationContent> = {
       whatsappBtn: "WhatsApp Instant Quote",
       viewServicesBtn: "Explore Services",
       stats: {
-        moves: "950+",
+        moves: "100+",
         movesLabel: "Successful Moves",
         satisfaction: "4.9/5",
         satisfactionLabel: "Client Rating",
@@ -637,7 +637,7 @@ export const translations: Record<"en" | "ar", TranslationContent> = {
       whatsappBtn: "تسعيرة فورية عبر واتساب",
       viewServicesBtn: "استعراض الخدمات",
       stats: {
-        moves: "+950",
+        moves: "+100",
         movesLabel: "عملية نقل ناجحة",
         satisfaction: "4.9/5",
         satisfactionLabel: "تقييم العملاء",

@@ -23,6 +23,7 @@ import { WhatsAppIcon } from "@/components/WhatsAppIcon";
 import { Breadcrumb } from "@/components/Breadcrumb";
 import { useLanguage } from "@/context/LanguageContext";
 import { PRICING_TABLE, ADDON_PRICING, PRICE_FACTORS } from "@/data/pricingData";
+import { MovingCostCalculator } from "@/components/MovingCostCalculator";
 
 export const PricingPageContent: React.FC = () => {
   const { lang, dir } = useLanguage();
@@ -158,6 +159,9 @@ export const PricingPageContent: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Interactive Cost Calculator */}
+      <MovingCostCalculator />
 
       {/* 2. Featured Visual: Transparent In-Home Quoting & Packing */}
       <section className="py-8 px-4 sm:px-6 max-w-7xl mx-auto -mt-10">

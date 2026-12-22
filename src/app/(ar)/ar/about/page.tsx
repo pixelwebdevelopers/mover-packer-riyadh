@@ -3,13 +3,13 @@ import { AboutPageContent } from "@/app/(en)/about/AboutPageContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
 
 export const metadata: Metadata = {
-  title: "من نحن | شركة نقل عفش معتمدة بالرياض بخبرة 15 عاماً",
+  title: "من نحن | شركة نقل عفش بالرياض — Movers Packer Riyadh",
   description:
-    "تعرف على فريق وشركة نقل عفش بالرياض. أكثر من 15 عاماً من الخبرة في خدمات نقل الأثاث المنزلي والمكتبي، فك وتركيب غرف النوم، تغليف عالي الجودة وضمان سلامة المنقولات بنسبة 100%.",
+    "تعرف على فريق شركة نقل عفش بالرياض (Movers Packer Riyadh). طاقم محترف لنقل الأثاث المنزلي والمكتبي، فك وتركيب غرف النوم، وتغليف عالي الجودة. اتصل: +966 53 047 4908.",
   alternates: getLanguageAlternates("/about", "ar"),
   openGraph: {
-    title: "من نحن | شركة نقل عفش معتمدة في الرياض",
-    description: "خبرة 15 عاماً وأكثر من 850 عميل راضٍ في نقل الأثاث والفك والتركيب بالرياض.",
+    title: "من نحن | شركة نقل عفش بالرياض",
+    description: "فريق متخصص ومرخص لنقل الأثاث والفك والتركيب والتغليف بالرياض.",
     url: `${SITE_CONFIG.baseUrl}/ar/about`,
     siteName: "شركة نقل عفش بالرياض",
     locale: "ar_SA",

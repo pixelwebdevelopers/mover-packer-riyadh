@@ -2,6 +2,7 @@ import { MetadataRoute } from "next";
 import { SITE_CONFIG } from "@/config/site";
 import { DISTRICTS_DATA } from "@/data/districtsData";
 import { ROUTES_DATA } from "@/data/routesData";
+import { BLOG_POSTS } from "@/data/blogData";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.baseUrl;
@@ -16,6 +17,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/services/villa-movers-riyadh", changeFrequency: "weekly" as const, priority: 0.95 },
     { path: "/services/office-relocation-riyadh", changeFrequency: "weekly" as const, priority: 0.95 },
     { path: "/services/furniture-moving-packing-riyadh", changeFrequency: "weekly" as const, priority: 0.95 },
+    { path: "/services/dyna-pickup-riyadh", changeFrequency: "weekly" as const, priority: 0.95 },
     { path: "/services/residential-moving", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/services/furniture-assembly", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/services/packing-services", changeFrequency: "weekly" as const, priority: 0.9 },
@@ -27,6 +29,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/routes", changeFrequency: "weekly" as const, priority: 0.95 },
     { path: "/process", changeFrequency: "monthly" as const, priority: 0.8 },
     { path: "/about", changeFrequency: "monthly" as const, priority: 0.8 },
+    { path: "/blog", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/contact", changeFrequency: "weekly" as const, priority: 0.9 },
     { path: "/terms", changeFrequency: "monthly" as const, priority: 0.5 },
   ];
@@ -45,7 +48,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority: 0.9,
   }));
 
-  const allPaths = [...corePaths, ...districtPaths, ...routePaths];
+  // Blog article paths
+  const blogPaths = BLOG_POSTS.map((post) => ({
+    path: `/blog/${post.slug}`,
+    changeFrequency: "monthly" as const,
+    priority: 0.85,
+  }));
+
+  const allPaths = [...corePaths, ...districtPaths, ...routePaths, ...blogPaths];
 
   // Generate both English (default root) and Arabic (/ar/ prefix) entries
   const sitemapEntries: MetadataRoute.Sitemap = [];
