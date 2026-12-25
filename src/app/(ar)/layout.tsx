@@ -1,24 +1,9 @@
 import type { Metadata } from "next";
-import { Cairo, Tajawal } from "next/font/google";
 import "@/styles/globals.css";
 import { LanguageProvider } from "@/context/LanguageContext";
 import { StructuredData } from "@/components/StructuredData";
 import { SiteShell } from "@/components/SiteShell";
 import { SITE_CONFIG, getLanguageAlternates } from "@/config/site";
-
-const cairo = Cairo({
-  subsets: ["arabic", "latin"],
-  weight: ["500", "600", "700", "800", "900"],
-  variable: "--font-cairo",
-  display: "swap",
-});
-
-const tajawal = Tajawal({
-  subsets: ["arabic", "latin"],
-  weight: ["400", "500", "700", "800"],
-  variable: "--font-tajawal",
-  display: "swap",
-});
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.baseUrl),
@@ -87,7 +72,7 @@ export default function ArabicRootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="ar" dir="rtl" className={`${cairo.variable} ${tajawal.variable}`}>
+    <html lang="ar" dir="rtl">
       <body className="antialiased selection:bg-brand-accent selection:text-slate-900 bg-surface-page">
         <StructuredData />
         <LanguageProvider>
