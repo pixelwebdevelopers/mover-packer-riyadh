@@ -162,6 +162,16 @@ export const Footer: React.FC = () => {
                 </Link>
               </li>
               <li>
+                <Link href={localePath("/services/kitchen-disassembly-riyadh")} className="hover:text-[#FBB017] transition-colors font-medium block">
+                  {lang === "ar" ? "فك وتركيب مطابخ بالرياض" : "Kitchen Disassembly Riyadh"}
+                </Link>
+              </li>
+              <li>
+                <Link href={localePath("/services/same-day-movers-riyadh")} className="hover:text-[#FBB017] transition-colors font-medium block">
+                  {lang === "ar" ? "نقل عفش مستعجل بالرياض" : "Same-Day Movers Riyadh"}
+                </Link>
+              </li>
+              <li>
                 <Link href={localePath("/areas/north-riyadh")} className="hover:text-[#FBB017] transition-colors font-medium block">
                   {lang === "ar" ? "نقل عفش شمال الرياض" : "Movers in North Riyadh"}
                 </Link>

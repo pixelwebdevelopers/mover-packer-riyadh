@@ -29,7 +29,7 @@ export const Services: React.FC = () => {
     },
     {
       slug: "/services/villa-movers-riyadh",
-      image: "/images/hero-movers.jpg",
+      image: "/images/villa-movers.webp",
       badgeEn: "White-Glove VIP",
       badgeAr: "خدمة VIP للفلل",
       titleEn: "Villa Movers and Packers Riyadh",

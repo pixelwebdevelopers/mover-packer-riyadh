@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ROUTES_DATA } from "@/data/routesData";
 import { RouteDetailContent } from "./RouteDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { INDEXED_ROUTE_SLUGS } from "@/config/seoIndex";
 
 interface PageProps {
   params: { slug: string };
@@ -22,6 +23,9 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: route.metaTitle.en,
     description: route.metaDescription.en || route.metaDescription.ar,
     alternates: getLanguageAlternates(`/routes/${params.slug}`, "en"),
+    ...(INDEXED_ROUTE_SLUGS.has(params.slug)
+      ? {}
+      : { robots: { index: false, follow: true } }),
     openGraph: {
       title: route.metaTitle.en,
       description: route.metaDescription.en || route.metaDescription.ar,

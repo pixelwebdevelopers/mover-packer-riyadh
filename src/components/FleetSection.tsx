@@ -11,8 +11,8 @@ export const FleetSection: React.FC = () => {
   const phoneRaw = "966530474908";
 
   const fleetImages = [
-    "/images/fleet-dyna-large.jpg",
     "/images/fleet-dyna-medium.jpg",
+    "/images/fleet-jumbo-dyna.webp",
     "/images/fleet-wanait.jpg",
   ];
 
@@ -52,7 +52,7 @@ export const FleetSection: React.FC = () => {
                 {/* Real Truck Photo */}
                 <div className="relative w-full h-52 bg-slate-100 overflow-hidden">
                   <Image
-                    src={fleetImages[idx] || "/images/fleet-dyna-large.jpg"}
+                    src={fleetImages[idx] || "/images/fleet-jumbo-dyna.webp"}
                     alt={v.name}
                     fill
                     className="object-cover group-hover:scale-105 transition-transform duration-500"

@@ -22,9 +22,9 @@ const tajawal = Tajawal({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.baseUrl),
-  title: "نقل عفش رياض | شركة Movers Packer Riyadh لنقل وتغليف الأثاث",
+  title: "شركة نقل عفش بالرياض من 300 ريال | فك وتركيب وتغليف 24 ساعة",
   description:
-    "أفضل شركة نقل عفش رياض للمنازل والفلل والمكاتب. فك وتركيب غرف النوم والمطابخ، تغليف ثلاثي، ودينا مقفلة لجميع أحياء ومحافظات الرياض. اتصل: +966 53 047 4908.",
+    "أفضل شركة نقل عفش بالرياض للمنازل والفلل والمكاتب من 300 ريال. فك وتركيب غرف النوم والمطابخ، تغليف ثلاثي، ودينا مقفلة. اتصل: +966 53 047 4908.",
   authors: [{ name: "Movers Packer Riyadh" }],
   creator: "Movers Packer Riyadh",
   publisher: "Movers Packer Riyadh",

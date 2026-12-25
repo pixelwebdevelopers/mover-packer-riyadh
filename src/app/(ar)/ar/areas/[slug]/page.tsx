@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { DISTRICTS_DATA } from "@/data/districtsData";
 import { DistrictDetailContent } from "@/app/(en)/areas/[slug]/DistrictDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { INDEXED_AREA_SLUGS } from "@/config/seoIndex";
 
 interface PageProps {
   params: { slug: string };
@@ -19,9 +20,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!district) return {};
 
   return {
-    title: `${district.metaTitle.ar} | نقل عفش رياض`,
+    title: `${district.metaTitle.ar} | نقل عفش بالرياض`,
     description: district.metaDescription.ar,
     alternates: getLanguageAlternates(`/areas/${params.slug}`, "ar"),
+    ...(INDEXED_AREA_SLUGS.has(params.slug)
+      ? {}
+      : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `${district.metaTitle.ar} | دينا نقل أثاث في ${district.name.ar}`,
       description: district.metaDescription.ar,

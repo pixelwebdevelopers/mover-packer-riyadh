@@ -168,8 +168,8 @@ export const PricingPageContent: React.FC = () => {
         <div className="bg-white rounded-3xl border border-slate-200 shadow-lg overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-0">
           <div className="lg:col-span-6 relative min-h-[300px] sm:min-h-[360px] lg:min-h-full">
             <Image
-              src="/images/prices-hero.jpg"
-              alt={lang === "ar" ? "فريق عمل محترف يقوم بتسعير وتغليف العفش داخل فيلا بالرياض" : "Professional moving team packing and inventorying furniture in a Riyadh villa"}
+              src="/images/riyadh-pricing-survey.webp"
+              alt={lang === "ar" ? "منسق نقل عفش بالرياض يقوم بمعاينة الأثاث وتحديد السعر الثابت" : "Moving coordinator inspecting furniture in a Riyadh home for a fixed quote"}
               fill
               className="object-cover"
               priority

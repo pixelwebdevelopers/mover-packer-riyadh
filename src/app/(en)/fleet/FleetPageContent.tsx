@@ -40,7 +40,7 @@ export const FleetPageContent: React.FC = () => {
         en: "Complete villas, multi-bedroom penthouses, large corporate offices",
         ar: "الفلل الكاملة، الشقق الكبيرة، والشركات والمؤسسات",
       },
-      image: "/images/fleet-dyna-large.jpg",
+      image: "/images/fleet-jumbo-dyna.webp",
       tag: { en: "Heavy Duty", ar: "حمولة ثقيلة" },
       specs: {
         en: [

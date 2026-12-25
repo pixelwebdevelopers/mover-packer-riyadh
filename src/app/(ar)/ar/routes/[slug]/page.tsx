@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { ROUTES_DATA } from "@/data/routesData";
 import { RouteDetailContent } from "@/app/(en)/routes/[slug]/RouteDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
+import { INDEXED_ROUTE_SLUGS } from "@/config/seoIndex";
 
 interface PageProps {
   params: { slug: string };
@@ -19,9 +20,12 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!route) return {};
 
   return {
-    title: `${route.metaTitle.ar} | نقل عفش رياض`,
+    title: `${route.metaTitle.ar} | نقل عفش بالرياض`,
     description: route.metaDescription.ar,
     alternates: getLanguageAlternates(`/routes/${params.slug}`, "ar"),
+    ...(INDEXED_ROUTE_SLUGS.has(params.slug)
+      ? {}
+      : { robots: { index: false, follow: true } }),
     openGraph: {
       title: `${route.metaTitle.ar} - دينا نقل اثاث مضمونة`,
       description: route.metaDescription.ar,

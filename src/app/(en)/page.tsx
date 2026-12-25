@@ -1,50 +1,79 @@
 import { Hero } from "@/components/Hero";
 import { MarqueeBanner } from "@/components/MarqueeBanner";
 import { Services } from "@/components/Services";
+import { PackingShowcaseSection } from "@/components/PackingShowcaseSection";
+import { MovingCostCalculator } from "@/components/MovingCostCalculator";
 import { ProcessSection } from "@/components/ProcessSection";
+import { ComparisonTableSection } from "@/components/ComparisonTableSection";
 import { RiyadhDistricts } from "@/components/RiyadhDistricts";
 import { TrustSection } from "@/components/TrustSection";
 import { FleetSection } from "@/components/FleetSection";
 import { Testimonials } from "@/components/Testimonials";
+import { BlogPreviewSection } from "@/components/BlogPreviewSection";
 import { SeoContentSection } from "@/components/SeoContentSection";
 import { FaqSection } from "@/components/FaqSection";
 import { ContactSection } from "@/components/ContactSection";
+import { Reveal } from "@/components/Reveal";
 
 export default function HomePage() {
   return (
     <>
-      {/* 1. Asymmetric Bento Hero with Live Dispatch Card */}
       <Hero />
-
-      {/* 2. Dual-Track Interactive Marquee (Keywords + Districts & Governorates) */}
       <MarqueeBanner />
 
-      {/* 3. Core Relocation Services (House, Villa, Office, Furniture Packing) */}
-      <Services />
+      <Reveal>
+        <Services />
+      </Reveal>
 
-      {/* 4. Systematic 4-Stage Moving Protocol */}
-      <ProcessSection />
+      <Reveal>
+        <PackingShowcaseSection />
+      </Reveal>
 
-      {/* 5. Riyadh 20 Districts & 16 Regional Governorates Coverage */}
-      <RiyadhDistricts />
+      <Reveal>
+        <div className="bg-white py-6">
+          <MovingCostCalculator />
+        </div>
+      </Reveal>
 
-      {/* 6. Trust, Guarantees & Master Crew */}
-      <TrustSection />
+      <Reveal>
+        <ProcessSection />
+      </Reveal>
 
-      {/* 7. Enclosed Dyna Fleet Specifications */}
-      <FleetSection />
+      <Reveal>
+        <ComparisonTableSection />
+      </Reveal>
 
-      {/* 8. Verified Riyadh Customer Testimonials */}
-      <Testimonials />
+      <Reveal>
+        <RiyadhDistricts />
+      </Reveal>
 
-      {/* 9. SEO & AEO Relocation Guide, Pricing & 16 Governorates */}
-      <SeoContentSection />
+      <Reveal>
+        <TrustSection />
+      </Reveal>
 
-      {/* 10. SEO & AEO FAQ Accordion */}
-      <FaqSection />
+      <Reveal>
+        <FleetSection />
+      </Reveal>
 
-      {/* 10. Direct Dispatch & Instant WhatsApp Quote */}
-      <ContactSection />
+      <Reveal>
+        <Testimonials />
+      </Reveal>
+
+      <Reveal>
+        <BlogPreviewSection />
+      </Reveal>
+
+      <Reveal>
+        <SeoContentSection />
+      </Reveal>
+
+      <Reveal>
+        <FaqSection />
+      </Reveal>
+
+      <Reveal>
+        <ContactSection />
+      </Reveal>
     </>
   );
 }

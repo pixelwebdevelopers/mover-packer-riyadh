@@ -22,9 +22,9 @@ const tajawal = Tajawal({
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE_CONFIG.baseUrl),
-  title: "Movers Packer Riyadh | House, Villa & Office Shifting",
+  title: "Movers & Packers in Riyadh | From 300 SAR • Same-Day",
   description:
-    "Trusted movers and packers in Riyadh for house shifting, villa relocation, office moving & furniture packing. Insured closed Dyna trucks. Call +966 53 047 4908.",
+    "House shifting, villa movers & office relocation in Riyadh from 300 SAR. Closed Dyna trucks, master carpenters & 3-layer packing 24/7. Call +966 53 047 4908.",
   authors: [{ name: "Movers Packer Riyadh" }],
   creator: "Movers Packer Riyadh",
   publisher: "Movers Packer Riyadh",

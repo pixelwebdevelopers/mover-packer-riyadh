@@ -174,7 +174,7 @@ export const KEYWORD_SERVICES: Record<string, ServiceDetail> = {
       en: "Multi-truck Jumbo Dyna convoys, floor-protection runners, custom crating for chandeliers and marble tables, and 2+ master carpenters for Riyadh villas.",
       ar: "أسطول شاحنات دينا جامبو، ممرات حماية للرخام والباركيه، تغليف خاص للنجف والطاولات الرخامية، ونجارون متخصصون للفلل.",
     },
-    image: "/images/hero-movers.jpg",
+    image: "/images/villa-movers.webp",
     overviewHeading: {
       en: "Tailored Logistics for Riyadh Villas & Residential Compounds",
       ar: "لوجستيات مخصصة لنقل الفلل والمجمعات السكنية بالرياض",
@@ -725,6 +725,287 @@ export const KEYWORD_SERVICES: Record<string, ServiceDetail> = {
     pricingNote: {
       en: "Wanait Pickup: 180–300 SAR | 4.5m Closed Dyna: 300–650 SAR | 6m Jumbo Dyna: 650–950 SAR. Call +966 53 047 4908.",
       ar: "وانيت: 180-300 ريال | دينا 4.5م: 300-650 ريال | دينا جامبو 6م: 650-950 ريال. اتصل: +966 53 047 4908.",
+    },
+  },
+
+  "kitchen-disassembly-riyadh": {
+    slug: "kitchen-disassembly-riyadh",
+    metaTitle: {
+      en: "Kitchen Disassembly & Installation Riyadh | Carpenters & Marble",
+      ar: "فك وتركيب مطابخ بالرياض | قص رخام وتعديل دواليب المطبخ",
+    },
+    metaDescription: {
+      en: "Expert kitchen disassembly, relocation, marble cutting & cabinet reinstallation in Riyadh. Aluminum, IKEA & wood kitchens refitted cleanly. Call +966 53 047 4908.",
+      ar: "فني فك وتركيب مطابخ بالرياض مع تعديل المقاسات وقص الرخام ونقل دواليب المطبخ الألمنيوم والخشب وايكيا بوزن دقيق. اتصل: +966 53 047 4908.",
+    },
+    metaKeywords: {
+      en: "kitchen disassembly riyadh, kitchen installation riyadh, kitchen movers riyadh, marble cutting riyadh",
+      ar: "فك وتركيب مطابخ بالرياض, نقل مطابخ بالرياض, قص رخام مطابخ بالرياض",
+    },
+    heroBadge: {
+      en: "Specialized Kitchen Carpenters & Fitters",
+      ar: "فنيون متخصصون في فك وتركيب المطابخ بالرياض",
+    },
+    heroTitle: {
+      en: "Kitchen Disassembly & Installation Riyadh",
+      ar: "فك وتركيب وتعديل المطابخ بالرياض",
+    },
+    heroSubtitle: {
+      en: "Precision dismantling, marble/granite countertop handling, layout resizing, and wall-level reinstallation for aluminum, IKEA, and custom wooden kitchens.",
+      ar: "فك دقيق لدواليب المطبخ الألمنيوم والخشب وايكيا، حماية ونقل الرخام، وتعديل المقاسات ليتناسب المطبخ تماماً مع منزلك الجديد.",
+    },
+    image: "/images/kitchen-carpentry.webp",
+    overviewHeading: {
+      en: "Moving & Refitting Fitted Kitchens Without Cracked Marble or Sagging Cabinets",
+      ar: "نقل وتعديل المطابخ الجاهزة والتفصيل بدون كسر الرخام أو تلف المفصلات",
+    },
+    overviewText: {
+      en: [
+        "Fitted kitchens in Riyadh apartments and villas rarely match the exact wall dimensions of your next home. Moving a kitchen without a specialized kitchen carpenter risks cracked granite slabs, stripped aluminum frames, and misaligned sink cutouts.",
+        "Our kitchen disassembly & installation Riyadh technicians detach upper and lower cabinets cleanly, wrap marble countertops in protective foam, adjust cabinet widths or cut marble on-site where needed, and re-level every hinge and drawer track.",
+      ],
+      ar: [
+        "نادراً ما تتطابق مقاسات المطبخ القديم مع مساحة المطبخ في الشقة أو الفيلا الجديدة. فك المطبخ بدون فني متخصص قد يعرض الرخام للكسر أو يسبب ميلان الدواليب والأبواب.",
+        "يتولى فنيو المطابخ لدينا فك الوحدات العلوية والسفلية بدقة، تغليف الرخام بالفوم، تعديل المقاسات وقص الرخام عند الحاجة، وإعادة تثبيت المجلى والشفاط ووزن المفصلات.",
+      ],
+    },
+    featuresHeading: {
+      en: "Kitchen Relocation Capabilities",
+      ar: "خدمات فك وتركيب المطابخ",
+    },
+    features: [
+      {
+        title: { en: "Aluminum, Wood & IKEA Kitchens", ar: "مطابخ ألمنيوم وخشب وايكيا" },
+        desc: {
+          en: "Full dismantling and wall-anchored reinstallation for all modern and custom kitchen systems.",
+          ar: "فك وإعادة تثبيت احترافي لمطابخ الألمنيوم والكلادينج والخشب وايكيا.",
+        },
+      },
+      {
+        title: { en: "Marble & Granite Countertop Care", ar: "نقل وقص الرخام والجرانيت" },
+        desc: {
+          en: "Padded upright transport for stone slabs plus precision wet-cutting to fit new wall lengths.",
+          ar: "نقل آمن لألواح الرخام بوضع رأسي مع قص وتعديل المقاسات في الموقع.",
+        },
+      },
+      {
+        title: { en: "Sink, Faucet & Hood Reconnection", ar: "تركيب المجلى والشفاط والفرن" },
+        desc: {
+          en: "Careful detachment and re-sealing of kitchen sinks, silicone joints, and range hoods.",
+          ar: "فك وإعادة تركيب حوض الغسيل والسيليكون والشفاط ومكان الفرن.",
+        },
+      },
+      {
+        title: { en: "Soft-Close Hinge & Track Tuning", ar: "وزن المفصلات وسكك الأدراج" },
+        desc: {
+          en: "Replacement of worn hinges and laser-level alignment so every door closes smoothly.",
+          ar: "تبديل المفصلات التالفة وضبط ميزان الأبواب والأدراج بدقة تامة.",
+        },
+      },
+    ],
+    workflowHeading: {
+      en: "4-Step Kitchen Moving Protocol",
+      ar: "خطوات فك ونقل وتركيب المطبخ",
+    },
+    workflow: [
+      {
+        step: "01",
+        title: { en: "Wall Measurement & Quote", ar: "معاينة المقاسات والتسعير" },
+        desc: { en: "Send photos of your current kitchen and new kitchen wall at +966 53 047 4908.", ar: "أرسل صور المطبخ القديم والجديد على +966 53 047 4908." },
+      },
+      {
+        step: "02",
+        title: { en: "Detaching Slabs & Cabinets", ar: "فك الرخام والدواليب" },
+        desc: { en: "Silicone joints are scored cleanly; marble and cabinets are wrapped separately.", ar: "فصل السيليكون وفك الرخام والوحدات وتغليف كل جزء على حدة." },
+      },
+      {
+        step: "03",
+        title: { en: "Protected Upright Transit", ar: "النقل الرأسي الآمن" },
+        desc: { en: "Stone countertops and glass cabinet doors ride upright and strapped inside our closed Dyna.", ar: "تُثبت ألواح الرخام والزجاج بوضع رأسي داخل الدينا المقفلة." },
+      },
+      {
+        step: "04",
+        title: { en: "Refitting, Cutting & Sealing", ar: "التركيب والتعديل والسيليكون" },
+        desc: { en: "Cabinets are anchored, marble fitted and sealed, and doors laser-leveled.", ar: "تثبيت الدواليب، تركيب الرخام، سد الفواصل بالسيليكون، ووزن الأبواب." },
+      },
+    ],
+    benefitsHeading: {
+      en: "Why Hire Our Kitchen Technicians",
+      ar: "لماذا تختار فنيي المطابخ لدينا؟",
+    },
+    benefits: {
+      en: [
+        "Saves thousands of SAR by reusing your existing fitted kitchen",
+        "Zero-crack marble transport & clean on-site adjustments",
+        "Transparent pricing from 250–450 SAR depending on kitchen meters",
+        "Available standalone or bundled with full house shifting",
+      ],
+      ar: [
+        "يوفر آلاف الريالات عبر إعادة تركيب وتعديل مطبخك الحالي",
+        "حماية تامة للرخام والجرانيت مع تعديل المقاسات في الموقع",
+        "أسعار واضحة تبدأ من 250 إلى 450 ريال حسب حجم المطبخ",
+        "متاح كخدمة مستقلة أو ضمن باقة نقل عفش الشقة",
+      ],
+    },
+    faqsHeading: {
+      en: "Kitchen Disassembly Riyadh — FAQs",
+      ar: "أسئلة شائعة حول فك وتركيب المطابخ بالرياض",
+    },
+    faqs: [
+      {
+        q: { en: "How much does kitchen disassembly and reinstallation cost in Riyadh?", ar: "كم سعر فك وتركيب المطبخ في الرياض؟" },
+        a: { en: "Standard kitchen dismantling and reinstallation costs 250–450 SAR depending on cabinet length and whether marble cutting is required.", ar: "يتراوح سعر فك وتركيب المطبخ بين 250 و450 ريال حسب عدد الأمتار والحاجة لقص الرخام." },
+      },
+      {
+        q: { en: "Can you resize my old kitchen to fit a smaller or L-shaped new kitchen?", ar: "هل يمكن تعديل المطبخ القديم ليناسب مساحة مطبخ أصغر أو زاوية مختلفة؟" },
+        a: { en: "Yes, our kitchen carpenters rearrange upper/lower units and trim marble countertops to match the new layout.", ar: "نعم، يعيد الفنيون ترتيب الدواليب وقص الرخام ليتطابق مع تصميم المطبخ الجديد." },
+      },
+      {
+        q: { en: "Do you bring new hinges, wall anchors, and waterproof silicone?", ar: "هل توفرون المسامير والفيشر والسيليكون المقاوم للماء؟" },
+        a: { en: "Yes, our team carries heavy-duty wall anchors, screws, and anti-mold kitchen silicone.", ar: "نعم، يحضر الفنيون كافة أدوات التثبيت والفيشر والسيليكون المقاوم للرطوبة." },
+      },
+    ],
+    pricingNote: {
+      en: "Kitchen disassembly & installation in Riyadh starts from 250–450 SAR. Call +966 53 047 4908.",
+      ar: "يبدأ فك وتركيب المطابخ بالرياض من 250 إلى 450 ريال. اتصل: +966 53 047 4908.",
+    },
+  },
+
+  "same-day-movers-riyadh": {
+    slug: "same-day-movers-riyadh",
+    metaTitle: {
+      en: "Same-Day Movers in Riyadh | Urgent 24/7 Shifting & Dyna",
+      ar: "نقل عفش مستعجل بالرياض | دينا نقل عفش فورية في نفس اليوم 24/7",
+    },
+    metaDescription: {
+      en: "Need urgent same-day movers in Riyadh? Fast dispatch for last-minute apartment shifting, lease-end moves, and express Dyna/pickup delivery 24/7. Call +966 53 047 4908.",
+      ar: "خدمة نقل عفش مستعجل بالرياض في نفس اليوم على مدار 24 ساعة. تحرك فوري بدينا مقفلة وعمال ونجار لإنهاء النقل قبل انتهاء عقد الإيجار. اتصل: +966 53 047 4908.",
+    },
+    metaKeywords: {
+      en: "same day movers riyadh, urgent movers riyadh, emergency house shifting riyadh, last minute movers riyadh",
+      ar: "نقل عفش مستعجل بالرياض, نقل عفش في نفس اليوم بالرياض, دينا نقل عفش فورية",
+    },
+    heroBadge: {
+      en: "24/7 Rapid Same-Day Dispatch",
+      ar: "استجابة فورية ونقل مستعجل في نفس اليوم",
+    },
+    heroTitle: {
+      en: "Same-Day & Urgent Movers in Riyadh",
+      ar: "نقل عفش مستعجل بالرياض (في نفس اليوم)",
+    },
+    heroSubtitle: {
+      en: "Last-minute lease deadline or sudden move? We dispatch closed Dyna trucks with trained movers and carpenters the same day—morning, evening, or weekends.",
+      ar: "انتهى عقد الإيجار أو تحتاج لنقل فوري اليوم؟ نوفر دينا مقفلة مع عمال ونجار فك وتركيب للتنفيذ في نفس اليوم صباحاً أو مساءً.",
+    },
+    image: "/images/crew-team.jpg",
+    overviewHeading: {
+      en: "Fast Same-Day Relocation Without Compromising Furniture Safety",
+      ar: "سرعة التنفيذ في نفس اليوم مع الحفاظ الكامل على سلامة الأثاث",
+    },
+    overviewText: {
+      en: [
+        "Urgent moves happen—whether a tenancy handover is due tonight, another mover cancelled at the last minute, or you just purchased furniture that needs immediate transport. Our same-day movers in Riyadh keep standby 4.5m and 6m closed Dyna crews ready across North, East, South, and West Riyadh.",
+        "Even on urgent dispatches, we never skip protection: we bring bubble wrap, stretch film, furniture blankets, and cordless carpentry tools to finish your move cleanly on the same day.",
+      ],
+      ar: [
+        "قد تضطر أحياناً لنقل عفشك بشكل عاجل بسبب موعد تسليم شقة أو إلغاء حجز آخر في اللحظة الأخيرة. نوفر فرق طوارئ جاهزة للتحرك في نفس اليوم في شمال وشرق وجنوب وغرب الرياض.",
+        "رغم سرعة التنفيذ، لا نتنازل أبداً عن الأمان؛ إذ نصل ومعنا رولات التغليف، البطانيات، وأدوات النجارة لإتمام النقل والتركيب في نفس اليوم.",
+      ],
+    },
+    featuresHeading: {
+      en: "Same-Day Express Capabilities",
+      ar: "مميزات النقل المستعجل بالرياض",
+    },
+    features: [
+      {
+        title: { en: "Standby Crews Across 4 Riyadh Zones", ar: "فرق جاهزة في قطاعات الرياض الأربعة" },
+        desc: {
+          en: "Trucks stationed near major ring roads for rapid dispatch across North, East, South, and West Riyadh.",
+          ar: "سيارات جاهزة قرب الطرق الدائرية للتحرك السريع في شمال وشرق وجنوب وغرب الرياض.",
+        },
+      },
+      {
+        title: { en: "No-Surprise Urgent Pricing", ar: "أسعار واضحة بدون استغلال" },
+        desc: {
+          en: "Transparent SAR rates confirmed immediately on WhatsApp before the crew departs.",
+          ar: "تسعيرة عادلة وواضحة تُؤكد عبر واتساب فوراً بدون استغلال للظرف الطارئ.",
+        },
+      },
+      {
+        title: { en: "Full Crew + Carpenter Ready", ar: "طاقم متكامل مع النجار" },
+        desc: {
+          en: "Every urgent truck arrives with loaders, stretch wrap, blankets, and carpentry tools.",
+          ar: "تصل السيارة مع العمال ومواد التغليف وأدوات فك وتركيب غرف النوم.",
+        },
+      },
+      {
+        title: { en: "Evening & Late-Night Moves", ar: "تنفيذ مسائي وعلى مدار 24 ساعة" },
+        desc: {
+          en: "Available after work hours and on weekends when traffic is lighter.",
+          ar: "متاحون بعد ساعات الدوام الرسمي وفي المساء وأيام العطلات.",
+        },
+      },
+    ],
+    workflowHeading: {
+      en: "3-Step Rapid Dispatch",
+      ar: "خطوات الحجز الفوري",
+    },
+    workflow: [
+      {
+        step: "01",
+        title: { en: "Call or WhatsApp Now", ar: "اتصل أو راسلنا الآن" },
+        desc: { en: "Call +966 53 047 4908 or send your location pin and room count on WhatsApp.", ar: "اتصل على +966 53 047 4908 أو أرسل الموقع وعدد الغرف بالواتساب." },
+      },
+      {
+        step: "02",
+        title: { en: "Instant Fixed Confirmation", ar: "تأكيد فوري للسعر والموعد" },
+        desc: { en: "Receive your exact SAR price and truck ETA within minutes.", ar: "تحصل على السعر النهائي ووقت وصول السيارة خلال دقائق." },
+      },
+      {
+        step: "03",
+        title: { en: "Same-Day Pack, Move & Assemble", ar: "الفك والنقل والتركيب بنفس اليوم" },
+        desc: { en: "Our crew completes dismantling, enclosed transport, and reassembly the same day.", ar: "ينهي الفريق الفك والتغليف والنقل والتركيب في نفس اليوم." },
+      },
+    ],
+    benefitsHeading: {
+      en: "Why Book Our Same-Day Service",
+      ar: "مزايا خدمة النقل المستعجل معنا",
+    },
+    benefits: {
+      en: [
+        "Ideal for last-minute lease handovers or cancelled mover replacements",
+        "Same transparent SAR pricing as scheduled moves",
+        "Closed, dust-proof Dyna trucks protect your furniture day or night",
+        "24/7 phone & WhatsApp support desk: +966 53 047 4908",
+      ],
+      ar: [
+        "الحل الأمثل لتسليم الشقق العاجل أو عند تأخر شركات أخرى",
+        "نفس الأسعار الشفافة بدون رسوم طوارئ مبالغ فيها",
+        "دينا مقفلة تحمي الأثاث نهاراً وليلاً",
+        "دعم وحجز فوري 24/7 عبر +966 53 047 4908",
+      ],
+    },
+    faqsHeading: {
+      en: "Same-Day Movers Riyadh — FAQs",
+      ar: "أسئلة شائعة حول النقل المستعجل بالرياض",
+    },
+    faqs: [
+      {
+        q: { en: "Can I really get a Dyna and crew today in Riyadh?", ar: "هل يمكن فعلاً توفير دينا وعمال اليوم في الرياض؟" },
+        a: { en: "Yes, we keep standby crews for same-day requests across all Riyadh districts 24/7.", ar: "نعم، نحتفظ بفرق جاهزة للطلبات الفورية في نفس اليوم بمختلف أحياء الرياض." },
+      },
+      {
+        q: { en: "Do you charge extra for same-day or evening moves?", ar: "هل توجد رسوم إضافية على النقل في نفس اليوم أو المساء؟" },
+        a: { en: "Our standard SAR rates apply (300–450 SAR studio, 450–650 SAR 2BR, 650–950 SAR 3BR) with zero hidden fees.", ar: "تُطبق أسعارنا القياسية (300-450 استوديو، 450-650 غرفتين، 650-950 ثلاث غرف) بوضوح تام." },
+      },
+      {
+        q: { en: "Can you move just 2–3 urgent items today?", ar: "هل تنقلون قطعتين أو ثلاث قطع فقط بشكل مستعجل اليوم؟" },
+        a: { en: "Yes, we can dispatch an Express Wanait Pickup (180–300 SAR) for urgent single-item or small loads.", ar: "نعم، نرسل وانيت نقل سريع (180-300 ريال) للطلبات الصغيرة والمستعجلة." },
+      },
+    ],
+    pricingNote: {
+      en: "Same-day Riyadh moves: Wanait 180–300 SAR | Studio 300–450 SAR | 2BR 450–650 SAR. Call +966 53 047 4908 now.",
+      ar: "نقل مستعجل بالرياض: وانيت 180-300 ريال | استوديو 300-450 ريال | غرفتين 450-650 ريال. اتصل الآن: +966 53 047 4908.",
     },
   },
 };

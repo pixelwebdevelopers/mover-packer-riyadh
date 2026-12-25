@@ -73,6 +73,48 @@ export const TermsPageContent: React.FC = () => {
           </div>
         ))}
 
+        {/* Included vs. Client Responsibility Table */}
+        <div className="bg-white rounded-2xl border border-slate-200 shadow-xs overflow-hidden">
+          <div className="p-6 border-b border-slate-100">
+            <h2 className="text-lg font-black text-[#0B2240]">
+              {isAr ? "جدول المسؤوليات أثناء عملية النقل" : "Scope & Responsibility Matrix"}
+            </h2>
+          </div>
+          <div className="overflow-x-auto">
+            <table className="w-full text-start border-collapse text-xs sm:text-sm">
+              <thead>
+                <tr className="bg-[#F7F5F0] text-[#0B2240] border-b border-slate-200">
+                  <th className="py-3 px-4 font-black text-start">{isAr ? "البند" : "Category"}</th>
+                  <th className="py-3 px-4 font-black text-start">{isAr ? "مسؤولية الشركة" : "Covered by Movers"}</th>
+                  <th className="py-3 px-4 font-black text-start">{isAr ? "مسؤولية العميل" : "Client Preparation"}</th>
+                </tr>
+              </thead>
+              <tbody className="divide-y divide-slate-100">
+                {(isAr
+                  ? [
+                      ["الأثاث وغرف النوم", "فك، تغليف، نقل، وإعادة تركيب", "إفراغ الأدراج قبل وصول الفريق"],
+                      ["الأجهزة الكهربائية", "تغليف ونقل آمن (الثلاجة والغسالة)", "فصل الكهرباء وإذابة الثلج قبل 24 ساعة"],
+                      ["المقتنيات الثمينة", "غير مشمولة في الشاحنة", "الاحتفاظ بالنقود والذهب والأوراق الرسمية"],
+                      ["تصاريح الكمباوند والأبراج", "تقديم بيانات السائق والسيارة", "تأكيد موافقة إدارة المبنى / الأمن"],
+                    ]
+                  : [
+                      ["Furniture & Bedrooms", "Dismantling, wrapping, transit & reassembly", "Empty dresser & wardrobe drawers"],
+                      ["Major Appliances", "Padded upright transport & placement", "Unplug & defrost fridge 24h prior"],
+                      ["Valuables & Cash", "Not carried in moving trucks", "Keep gold, cash, IDs & laptops personally"],
+                      ["Compound / Tower Permits", "Supply driver ID & truck plate details", "Confirm gate clearance with management"],
+                    ]
+                ).map((row, rIdx) => (
+                  <tr key={rIdx}>
+                    <td className="py-3 px-4 font-bold text-[#0B2240]">{row[0]}</td>
+                    <td className="py-3 px-4 text-slate-700">{row[1]}</td>
+                    <td className="py-3 px-4 text-slate-600">{row[2]}</td>
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </div>
+
         <div className="bg-[#0B2240] text-white rounded-2xl p-6 flex flex-col sm:flex-row items-center justify-between gap-4">
           <div className="flex items-center gap-3">
             <ShieldCheck className="w-7 h-7 text-[#FBB017] shrink-0" />

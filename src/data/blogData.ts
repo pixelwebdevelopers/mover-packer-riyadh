@@ -340,4 +340,155 @@ export const BLOG_POSTS: BlogPost[] = [
       },
     ],
   },
+  {
+    slug: "apartment-moving-checklist-riyadh",
+    title: {
+      en: "Apartment Moving Checklist in Riyadh: 7 Days Before to Moving Day",
+      ar: "جدول تجهيز ونقل الشقق بالرياض: خطة 7 أيام قبل يوم النقل",
+    },
+    metaTitle: {
+      en: "Apartment Moving Checklist Riyadh | 7-Day Step-by-Step Guide",
+      ar: "جدول تجهيز ونقل الشقق بالرياض | خطة 7 أيام بدون توتر",
+    },
+    metaDescription: {
+      en: "Step-by-step apartment moving checklist for Riyadh residents: Ejar handover, SEC electricity transfer, AC booking, packing boxes, and moving-day timing.",
+      ar: "دليل عملي خطوة بخطوة لتجهيز نقل الشقق بالرياض: تسليم عقد إيجار، نقل فاتورة الكهرباء، حجز الدينا، وترقيم الكراتين.",
+    },
+    category: { en: "Moving Checklists", ar: "قوائم التجهيز" },
+    readTime: { en: "5 min read", ar: "5 دقائق قراءة" },
+    publishedAt: "2026-12-25",
+    image: "/images/riyadh-south-west.jpg",
+    excerpt: {
+      en: "Don't forget utility transfers, elevator booking, or AC dismantling—follow this 7-day Riyadh apartment moving timeline.",
+      ar: "خطة منظمة لمدة أسبوع قبل يوم النقل تغطي تجهيز الكراتين، حجز الدينا، فك المكيفات، ونقل الخدمات.",
+    },
+    intro: {
+      en: [
+        "Most moving-day stress in Riyadh comes from last-minute surprises: an unbooked building elevator, forgotten Split AC dismantling, or unpacking kitchen boxes at midnight without knowing which carton holds the kettle.",
+        "Follow this 7-day timeline tailored for Riyadh apartment tenants and families.",
+      ],
+      ar: [
+        "يحدث التوتر يوم النقل غالباً بسبب نسيان تفاصيل بسيطة مثل حجز مصعد العمارة أو ترتيب كراتين المطبخ أو حجز فني التكييف.",
+        "اتبع هذا الجدول العملي المصمم لسكان الشقق في الرياض لإتمام الانتقال بسلاسة.",
+      ],
+    },
+    tableTitle: {
+      en: "7-Day Riyadh Apartment Moving Timeline",
+      ar: "جدول الـ 7 أيام لتجهيز نقل الشقة بالرياض",
+    },
+    tableHeaders: {
+      en: ["Timeline", "Key Tasks", "Pro Tip"],
+      ar: ["التوقيت", "المهام الأساسية", "نصيحة عملية"],
+    },
+    tableRows: {
+      en: [
+        ["7 Days Before", "Declutter unused items; send room photos for fixed quote", "Book morning slot (8–9 AM) to beat Riyadh heat"],
+        ["4 Days Before", "Pack off-season clothes, books, and spare linens", "Label every box by destination room"],
+        ["2 Days Before", "Confirm building lift & parking access; schedule Split AC tech", "Defrost refrigerator 24h before moving"],
+        ["Moving Day", "Keep passports, gold, and laptops with you personally", "Do a final room-by-room check before truck leaves"],
+      ],
+      ar: [
+        ["قبل 7 أيام", "فرز الأغراض غير المستخدمة وإرسال صور الغرف للتسعير", "احجز الموعد الصباحي (8-9 صباحاً) لتفادي الحر"],
+        ["قبل 4 أيام", "تعبئة الملابس الموسمية والكتب والمفارش", "اكتب اسم الغرفة على كل كرتونة"],
+        ["قبل يومين", "تأكيد مصعد العمارة وموعد فني التكييف", "افصل الثلاجة قبل النقل بـ 24 ساعة"],
+        ["يوم النقل", "الاحتفاظ بالأوراق الرسمية والمجوهرات واللابتوب معك", "تفقد جميع الغرف والخزائن قبل المغادرة"],
+      ],
+    },
+    sections: [
+      {
+        heading: {
+          en: "Essentials Bag for Your First Night",
+          ar: "حقيبة الأساسيات لليلة الأولى",
+        },
+        paragraphs: {
+          en: [
+            "Pack one clearly marked overnight bag with chargers, toiletries, prayer mats, kids' essentials, and basic coffee/tea supplies so you never have to dig through 20 boxes on your first night.",
+          ],
+          ar: [
+            "جهز حقيبة منفصلة لليلة الأولى تحتوي على الشواحن، مستلزمات الأطفال، سجادات الصلاة، وأدوات القهوة والشاي لكي لا تضطر لفتح الكراتين في أول مساء.",
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "Should I empty dresser drawers before the movers arrive?", ar: "هل يجب إفراغ أدراج التسريحة والدواليب قبل وصول العمال؟" },
+        a: { en: "Yes—emptying drawers prevents wood joints from straining during lifting and keeps small items from shifting.", ar: "نعم، إفراغ الأدراج يحافظ على سلامة الخشب والمفصلات أثناء الحمل ويمنع تناثر الأغراض." },
+      },
+    ],
+  },
+  {
+    slug: "summer-heat-moving-riyadh",
+    title: {
+      en: "Moving in Riyadh Summer Heat: Protecting Furniture, Fridges & Electronics",
+      ar: "نصائح نقل الأثاث والأجهزة في حرارة الصيف بالرياض",
+    },
+    metaTitle: {
+      en: "Moving in Riyadh Summer Heat | Protect Furniture & Appliances",
+      ar: "نقل عفش بالرياض في الصيف | كيف تحمي الأثاث والأجهزة من الحرارة؟",
+    },
+    metaDescription: {
+      en: "How to protect leather sofas, refrigerators, TVs, and wooden wardrobes when moving in Riyadh's 45°C+ summer heat. Enclosed Dyna & timing guide.",
+      ar: "دليل حماية الكنب والخشب والثلاجات والشاشات عند نقل العفش في صيف الرياض الحار (45+ درجة) وأهمية الدينا المقفلة.",
+    },
+    category: { en: "Seasonal Tips", ar: "نصائح موسمية" },
+    readTime: { en: "4 min read", ar: "4 دقائق قراءة" },
+    publishedAt: "2026-12-25",
+    image: "/images/riyadh-north-east.jpg",
+    excerpt: {
+      en: "45°C+ sunlight and hot metal truck beds can warp wood and damage electronics—here is how to move safely in Riyadh's summer.",
+      ar: "أشعة الشمس المباشرة وحرارة الصيف قد تؤذي الجلود والأجهزة؛ تعرف على أفضل أوقات النقل وطرق الحماية.",
+    },
+    intro: {
+      en: [
+        "Between May and September, Riyadh afternoon temperatures routinely exceed 45°C. Moving furniture in an open pickup under direct sun can fade upholstery, soften adhesives on laminated wardrobes, and overheat sensitive electronics.",
+      ],
+      ar: [
+        "بين شهري مايو وسبتمبر تتجاوز درجات الحرارة في الرياض 45 درجة مئوية، ونقل الأثاث في سيارات مكشوفة قد يتلف الجلود والأجهزة والخشب المضغوط.",
+      ],
+    },
+    tableTitle: {
+      en: "Summer Heat Risks & Protection Matrix (Riyadh)",
+      ar: "مخاطر حرارة الصيف وطرق الحماية أثناء النقل",
+    },
+    tableHeaders: {
+      en: ["Item Type", "Summer Risk", "Our Protection Standard"],
+      ar: ["نوع القطعة", "خطر الحرارة", "طريقة الحماية المعتمدة"],
+    },
+    tableRows: {
+      en: [
+        ["Leather & Velvet Sofas", "UV fading & dust staining", "Stretch wrap + insulated closed Dyna"],
+        ["Refrigerators & Freezers", "Compressor oil displacement", "Upright load + wait 4–6h before plugging in"],
+        ["LED / OLED TVs", "Heat warping on screens", "Early morning / evening move in padded crate"],
+      ],
+      ar: [
+        ["الكنب الجلد والمخمل", "بهتان اللون وتراكم الغبار", "تغليف سترتش + دينا مقفلة ومعزولة"],
+        ["الثلاجات والفريزرات", "تحرك زيت الكمبروسر", "نقل رأسي + الانتظار 4-6 ساعات قبل التشغيل"],
+        ["الشاشات الذكية", "تأثر الشاشة بالحرارة", "النقل صباحاً أو مساءً داخل كرتون مبطن"],
+      ],
+    },
+    sections: [
+      {
+        heading: {
+          en: "Best Time Windows for Summer Moves in Riyadh",
+          ar: "أفضل أوقات نقل العفش في صيف الرياض",
+        },
+        paragraphs: {
+          en: [
+            "Book either early morning (6:30 AM – 10:30 AM) or evening (after 6:00 PM) when ambient temperatures are lower and crews work at peak efficiency.",
+          ],
+          ar: [
+            "يُنصح بحجز النقل في الصباح الباكر (6:30 – 10:30 صباحاً) أو في الفترة المسائية (بعد 6:00 مساءً) حيث تكون الأجواء ألطف وأسرع في الإنجاز.",
+          ],
+        },
+      },
+    ],
+    faqs: [
+      {
+        q: { en: "How long should I wait before turning on my fridge after a summer move?", ar: "كم ساعة يجب الانتظار قبل تشغيل الثلاجة بعد نقلها؟" },
+        a: { en: "Let the refrigerator stand upright for 4 to 6 hours before plugging it in so compressor oil settles properly.", ar: "يُفضل ترك الثلاجة قائمة لمدة 4 إلى 6 ساعات قبل توصيلها بالكهرباء ليستقر زيت الكمبروسر." },
+      },
+    ],
+  },
 ];
+
