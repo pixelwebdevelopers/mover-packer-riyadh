@@ -3,7 +3,6 @@ import { notFound } from "next/navigation";
 import { DISTRICTS_DATA } from "@/data/districtsData";
 import { DistrictDetailContent } from "./DistrictDetailContent";
 import { getLanguageAlternates, SITE_CONFIG } from "@/config/site";
-import { INDEXED_AREA_SLUGS } from "@/config/seoIndex";
 
 interface PageProps {
   params: { slug: string };
@@ -23,9 +22,6 @@ export function generateMetadata({ params }: PageProps): Metadata {
     title: district.metaTitle.en,
     description: district.metaDescription.en || district.metaDescription.ar,
     alternates: getLanguageAlternates(`/areas/${params.slug}`, "en"),
-    ...(INDEXED_AREA_SLUGS.has(params.slug)
-      ? {}
-      : { robots: { index: false, follow: true } }),
     openGraph: {
       title: district.metaTitle.en,
       description: district.metaDescription.en || district.metaDescription.ar,

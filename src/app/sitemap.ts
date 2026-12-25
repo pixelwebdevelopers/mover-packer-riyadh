@@ -3,7 +3,6 @@ import { SITE_CONFIG } from "@/config/site";
 import { DISTRICTS_DATA } from "@/data/districtsData";
 import { ROUTES_DATA } from "@/data/routesData";
 import { BLOG_POSTS } from "@/data/blogData";
-import { INDEXED_AREA_SLUGS, INDEXED_ROUTE_SLUGS } from "@/config/seoIndex";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = SITE_CONFIG.baseUrl;
@@ -37,23 +36,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { path: "/terms", changeFrequency: "monthly" as const, priority: 0.5 },
   ];
 
-  // Curated high-value district & regional zone paths
-  const districtPaths = Object.keys(DISTRICTS_DATA)
-    .filter((slug) => INDEXED_AREA_SLUGS.has(slug))
-    .map((slug) => ({
-      path: `/areas/${slug}`,
-      changeFrequency: "weekly" as const,
-      priority: 0.9,
-    }));
+  // All district & regional zone paths
+  const districtPaths = Object.keys(DISTRICTS_DATA).map((slug) => ({
+    path: `/areas/${slug}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  }));
 
-  // Curated intercity & governorate route paths
-  const routePaths = Object.keys(ROUTES_DATA)
-    .filter((slug) => INDEXED_ROUTE_SLUGS.has(slug))
-    .map((slug) => ({
-      path: `/routes/${slug}`,
-      changeFrequency: "weekly" as const,
-      priority: 0.9,
-    }));
+  // All intercity & governorate route paths
+  const routePaths = Object.keys(ROUTES_DATA).map((slug) => ({
+    path: `/routes/${slug}`,
+    changeFrequency: "weekly" as const,
+    priority: 0.9,
+  }));
 
   // Blog article paths
   const blogPaths = BLOG_POSTS.map((post) => ({
